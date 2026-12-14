@@ -1,0 +1,9 @@
+43
+~E 1 "./src/bancoderegistros.vhd" 5 bancoderegistros
+~A 1 "./src/bancoderegistros.vhd" 27 bancoderegistros
+~E 1 "./src/ALU.vhd" 5 alu_32bit
+~A 1 "./src/ALU.vhd" 15 behavioral
+~E 1 "./src/control_decoder.vhd" 4 control_decoder
+~A 1 "./src/control_decoder.vhd" 13 behavioral
+~E 1 "./compile/PRUEBAS.vhd" 25 pruebas
+~A 1 "./compile/PRUEBAS.vhd" 33 pruebas

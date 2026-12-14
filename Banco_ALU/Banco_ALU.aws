@@ -1,0 +1,12 @@
+[Version]
+Version=6.2
+[Designs]
+banco_alu=.\Banco_ALU\Banco_ALU.adf
+[Browser]
+sort=order
+mode=none
+[Order]
+order=1
+macro=
+[Expand]
+banco_alu=1

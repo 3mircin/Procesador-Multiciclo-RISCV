@@ -1,0 +1,95 @@
+[Project]
+Current Flow=Multivendor
+VCS=0
+version=1
+Current Config=compile
+
+[Configurations]
+compile=Banco_ALU
+
+[Library]
+Banco_ALU=.\Banco_ALU.lib
+
+[$LibMap$]
+Banco_ALU=.
+Active_lib=
+
+[Settings]
+FLOW_TYPE=HDL
+LANGUAGE=VHDL
+SYNTH_TOOL=<none>
+IMPL_TOOL=<none>
+FAMILY=
+FLOWTOOLS=ONLY_IMPL
+HESPrepare=0
+REFRESH_FLOW=1
+
+[IMPLEMENTATION]
+UCF=
+
+[HierarchyViewer]
+SortInfo=u
+HierarchyInformation=multiciclo|multiciclo|0 
+ShowHide=ShowTopLevel
+Selected=
+
+[file_out:/TOP2.bde]
+/..\compile\TOP2.vhd=-1
+
+[Files]
+/ALU.vhd=-1
+/branch_imm_gen.vhd=-1
+/Const_4.vhd=-1
+/CONTROL MEJORADO.vhd=-1
+/Conca.vhd=-1
+/bancoderegistros.vhd=-1
+/data_memory.vhd=-1
+/instruction_memory_2.vhd=-1
+/mux2to1_1bit.vhd=-1
+/instruction_memory.vhd=-1
+/mux2to1_5bit.vhd=-1
+/pc_register.vhd=-1
+/signal_extension.vhd=-1
+/pc_adder.vhd=-1
+/mux2to1_32bit.vhd=-1
+/control_decoder.vhd=-1
+/PRUEBAS.bde=-1
+/memoria_unificada.vhd=-1
+/MultiCiclo.bde=-1
+/control_multiciclo.vhd=-1
+/Mux4to1_32bit.vhd=-1
+/control_multiciclo.asf=-1
+
+[Files.Data]
+.\src\ALU.vhd=VHDL Source Code
+.\src\branch_imm_gen.vhd=VHDL Source Code
+.\src\Const_4.vhd=VHDL Source Code
+.\src\CONTROL MEJORADO.vhd=VHDL Source Code
+.\src\Conca.vhd=VHDL Source Code
+.\src\bancoderegistros.vhd=VHDL Source Code
+.\src\data_memory.vhd=VHDL Source Code
+.\src\instruction_memory_2.vhd=VHDL Source Code
+.\src\mux2to1_1bit.vhd=VHDL Source Code
+.\src\instruction_memory.vhd=VHDL Source Code
+.\src\mux2to1_5bit.vhd=VHDL Source Code
+.\src\pc_register.vhd=VHDL Source Code
+.\src\signal_extension.vhd=VHDL Source Code
+.\src\pc_adder.vhd=VHDL Source Code
+.\src\mux2to1_32bit.vhd=VHDL Source Code
+.\src\control_decoder.vhd=VHDL Source Code
+.\src\PRUEBAS.bde=Block Diagram
+.\src\memoria_unificada.vhd=VHDL Source Code
+.\src\MultiCiclo.bde=Block Diagram
+.\src\control_multiciclo.vhd=VHDL Source Code
+.\src\Mux4to1_32bit.vhd=VHDL Source Code
+.\src\control_multiciclo.asf=State Diagram
+
+[file_out:/PRUEBAS.bde]
+/..\compile\pruebas.vhd=-1
+
+[file_out:/MultiCiclo.bde]
+/..\compile\multiciclo.vhd=-1
+
+[file_out:/control_multiciclo.asf]
+/..\compile\control_multiciclo.vhd=-1
+

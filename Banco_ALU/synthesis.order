@@ -1,0 +1,4 @@
+i<>.\src\memoria_unificada.vhd
+i<>.\src\MultiCiclo.bde
+i<>.\src\control_multiciclo.vhd
+i<>.\src\,ux4to1_32bit.vhd

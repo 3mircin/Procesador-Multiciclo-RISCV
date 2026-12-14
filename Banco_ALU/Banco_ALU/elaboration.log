@@ -1,0 +1,20 @@
+elbread.dll ver. 1.0.5.375 Wed Sep 30 16:27:58 2026
+
+
+------------------------------------------------
+Entity            | Architecture     | Library
+------------------------------------------------
+pruebas           | pruebas          | banco_alu
+alu_32bit         | behavioral       | banco_alu
+bancoderegistros  | bancoderegistros | banco_alu
+control_decoder   | behavioral       | banco_alu
+------------------------------------------------
+
+-------------------------
+Package         | Library
+-------------------------
+standard        | std
+textio          | std
+std_logic_1164  | ieee
+numeric_std     | ieee
+-------------------------

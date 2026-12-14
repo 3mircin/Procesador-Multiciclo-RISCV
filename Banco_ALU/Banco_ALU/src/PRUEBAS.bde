@@ -1,0 +1,1377 @@
+SCHM0102
+
+HEADER
+{
+ FREEID 495
+ VARIABLES
+ {
+  #ARCHITECTURE="PRUEBAS"
+  #BLOCKTABLE_FILE="#table.bde"
+  #BLOCKTABLE_INCLUDED="1"
+  #ENTITY="PRUEBAS"
+  #LANGUAGE="VHDL"
+  AUTHOR="JaimeVGA"
+  COMPANY="LosYoguis/tTlinCorp"
+  CREATIONDATE="26/09/2026"
+  TITLE="No Title"
+ }
+ SYMBOL "#default" "alu_32bit" "alu_32bit"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1790455657"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,300,160)
+    FREEID 12
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,280,160)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,90,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (121,30,275,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,90,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    TEXT  9, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (233,70,275,94)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 8
+    }
+    TEXT  11, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,110,158,134)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 10
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="A(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (300,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="ALU_Result(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="B(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  8, 0, 0
+    {
+     COORD (300,80)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #LENGTH="20"
+      #NAME="Zero"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  10, 0, 0
+    {
+     COORD (0,120)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="alu_control(3:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "BancoDeRegistros" "BancoDeRegistros"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1790455661"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,220,280)
+    FREEID 18
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,200,280)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,87,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (110,30,195,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,87,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    TEXT  9, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (110,70,195,94)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 8
+    }
+    TEXT  11, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,110,87,134)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 10
+    }
+    TEXT  13, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,150,50,174)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 12
+    }
+    TEXT  15, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,190,92,214)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 14
+    }
+    TEXT  17, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,230,51,254)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 16
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="a1(4:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (220,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="do1(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="a2(4:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  8, 0, 0
+    {
+     COORD (220,80)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="do2(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  10, 0, 0
+    {
+     COORD (0,120)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="ad(4:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  12, 0, 0
+    {
+     COORD (0,160)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #NAME="clk"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  14, 0, 0
+    {
+     COORD (0,200)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="di(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  16, 0, 0
+    {
+     COORD (0,240)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #NAME="we"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "control_decoder" "control_decoder"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1790455663"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,300,160)
+    FREEID 10
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,280,160)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,118,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (142,30,275,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,118,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    TEXT  9, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,110,131,134)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 8
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="funct3(2:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (300,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="alu_control(3:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="funct7(6:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  8, 0, 0
+    {
+     COORD (0,120)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #NAME="opcode(6:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+}
+
+PAGE ""
+{
+ PAGEHEADER
+ {
+  PAGESIZE (2200,1700)
+  MARGINS (200,200,200,200)
+  RECT (0,0,100,200)
+ }
+ 
+ BODY
+ {
+  INSTANCE  29, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="alu_32bit"
+    #LIBRARY="#default"
+    #REFERENCE="U1"
+    #SYMBOL="alu_32bit"
+   }
+   COORD (1460,600)
+   VERTEXES ( (10,57), (6,73), (4,225), (2,240) )
+   PINPROP 2,"#PIN_STATE","0"
+  }
+  TEXT  30, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (1460,564,1499,599)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 29
+  }
+  TEXT  34, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (1460,760,1580,795)
+   MARGINS (1,1)
+   PARENT 29
+  }
+  INSTANCE  38, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="BancoDeRegistros"
+    #LIBRARY="#default"
+    #REFERENCE="U2"
+    #SYMBOL="BancoDeRegistros"
+   }
+   COORD (700,540)
+   VERTEXES ( (8,72), (14,226), (4,241), (2,254), (6,279), (10,329), (12,367), (16,370) )
+   PINPROP 16,"#PIN_STATE","0"
+  }
+  TEXT  39, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (700,504,739,539)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 38
+  }
+  TEXT  43, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (700,820,945,855)
+   MARGINS (1,1)
+   PARENT 38
+  }
+  INSTANCE  47, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="control_decoder"
+    #LIBRARY="#default"
+    #REFERENCE="U3"
+    #SYMBOL="control_decoder"
+   }
+   COORD (980,920)
+   VERTEXES ( (4,56), (2,340), (6,344), (8,348) )
+   PINPROP 8,"#PIN_STATE","0"
+  }
+  TEXT  48, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (980,884,1019,919)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 47
+  }
+  TEXT  52, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (980,1080,1191,1115)
+   MARGINS (1,1)
+   PARENT 47
+  }
+  VTX  56, 0, 0
+  {
+   COORD (1280,960)
+  }
+  VTX  57, 0, 0
+  {
+   COORD (1460,720)
+  }
+  VTX  59, 0, 0
+  {
+   COORD (1400,960)
+  }
+  BUS  60, 0, 0
+  {
+   NET 462
+   VTX 56, 59
+  }
+  VTX  61, 0, 0
+  {
+   COORD (1400,720)
+  }
+  BUS  62, 0, 0
+  {
+   NET 462
+   VTX 59, 61
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  63, 0, 0
+  {
+   NET 462
+   VTX 61, 57
+  }
+  VTX  72, 0, 0
+  {
+   COORD (920,620)
+  }
+  VTX  73, 0, 0
+  {
+   COORD (1460,680)
+  }
+  NET BUS  74, 0, 0
+  VTX  75, 0, 0
+  {
+   COORD (1160,620)
+  }
+  BUS  76, 0, 0
+  {
+   NET 74
+   VTX 72, 75
+  }
+  VTX  77, 0, 0
+  {
+   COORD (1160,680)
+  }
+  BUS  78, 0, 0
+  {
+   NET 74
+   VTX 75, 77
+  }
+  BUS  79, 0, 0
+  {
+   NET 74
+   VTX 77, 73
+  }
+  INSTANCE  174, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="Input"
+    #LIBRARY="#terminals"
+    #REFERENCE="CLK"
+    #SYMBOL="Input"
+   }
+   COORD (680,700)
+   VERTEXES ( (2,368) )
+  }
+  TEXT  175, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (571,683,629,718)
+   ALIGN 6
+   MARGINS (1,1)
+   PARENT 174
+  }
+  INSTANCE  179, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="Input"
+    #LIBRARY="#terminals"
+    #REFERENCE="WE"
+    #SYMBOL="Input"
+   }
+   COORD (660,780)
+   VERTEXES ( (2,371) )
+  }
+  TEXT  180, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (558,763,609,798)
+   ALIGN 6
+   MARGINS (1,1)
+   PARENT 179
+  }
+  NET WIRE  186, 0, 0
+  NET WIRE  190, 0, 0
+  VTX  225, 0, 0
+  {
+   COORD (1760,640)
+  }
+  VTX  226, 0, 0
+  {
+   COORD (700,740)
+  }
+  VTX  228, 0, 0
+  {
+   COORD (1860,640)
+  }
+  BUS  229, 0, 0
+  {
+   NET 461
+   VTX 225, 228
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  230, 0, 0
+  {
+   COORD (1860,280)
+  }
+  BUS  231, 0, 0
+  {
+   NET 461
+   VTX 228, 230
+  }
+  VTX  232, 0, 0
+  {
+   COORD (380,280)
+  }
+  BUS  233, 0, 0
+  {
+   NET 461
+   VTX 230, 232
+  }
+  VTX  234, 0, 0
+  {
+   COORD (380,740)
+  }
+  BUS  235, 0, 0
+  {
+   NET 461
+   VTX 232, 234
+  }
+  BUS  236, 0, 0
+  {
+   NET 461
+   VTX 234, 226
+  }
+  VTX  240, 0, 0
+  {
+   COORD (1460,640)
+  }
+  VTX  241, 0, 0
+  {
+   COORD (920,580)
+  }
+  NET BUS  242, 0, 0
+  VTX  243, 0, 0
+  {
+   COORD (1200,640)
+  }
+  BUS  244, 0, 0
+  {
+   NET 242
+   VTX 240, 243
+  }
+  VTX  245, 0, 0
+  {
+   COORD (1200,580)
+  }
+  BUS  246, 0, 0
+  {
+   NET 242
+   VTX 243, 245
+  }
+  BUS  247, 0, 0
+  {
+   NET 242
+   VTX 245, 241
+  }
+  INSTANCE  248, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="BusInput"
+    #LIBRARY="#terminals"
+    #REFERENCE="INSTR(31:0)"
+    #SYMBOL="BusInput"
+   }
+   COORD (460,900)
+   VERTEXES ( (2,313) )
+  }
+  TEXT  249, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (244,883,409,918)
+   ALIGN 6
+   MARGINS (1,1)
+   PARENT 248
+  }
+  VTX  254, 0, 0
+  {
+   COORD (700,580)
+  }
+  TEXT  262, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (577,550,724,579)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 328
+  }
+  VTX  279, 0, 0
+  {
+   COORD (700,620)
+  }
+  TEXT  286, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (597,590,744,619)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 324
+  }
+  NET BUS  290, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTR(19:15)"
+   }
+  }
+  NET BUS  293, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTR(24:20)"
+   }
+  }
+  VTX  313, 0, 0
+  {
+   COORD (460,900)
+  }
+  VTX  318, 0, 0
+  {
+   COORD (540,900)
+  }
+  BUS  319, 0, 0
+  {
+   NET 293
+   VTX 313, 318
+  }
+  VTX  320, 0, 0
+  {
+   COORD (540,620)
+  }
+  BUS  324, 0, 0
+  {
+   NET 293
+   VTX 279, 320
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  325, 0, 0
+  {
+   COORD (540,580)
+  }
+  BUS  327, 0, 0
+  {
+   NET 290
+   VTX 325, 320
+  }
+  BUS  328, 0, 0
+  {
+   NET 290
+   VTX 254, 325
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  329, 0, 0
+  {
+   COORD (700,660)
+  }
+  VTX  330, 0, 0
+  {
+   COORD (540,660)
+  }
+  BUS  331, 0, 0
+  {
+   NET 293
+   VTX 318, 330
+  }
+  BUS  332, 0, 0
+  {
+   NET 293
+   VTX 330, 320
+  }
+  BUS  334, 0, 0
+  {
+   NET 335
+   VTX 329, 330
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  NET BUS  335, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTR(11:7)"
+   }
+  }
+  TEXT  336, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (553,630,687,659)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 334
+  }
+  VTX  340, 0, 0
+  {
+   COORD (980,960)
+  }
+  VTX  341, 0, 0
+  {
+   COORD (540,960)
+  }
+  BUS  342, 0, 0
+  {
+   NET 352
+   VTX 340, 341
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  343, 0, 0
+  {
+   NET 293
+   VTX 341, 318
+  }
+  VTX  344, 0, 0
+  {
+   COORD (980,1000)
+  }
+  VTX  345, 0, 0
+  {
+   COORD (540,1000)
+  }
+  BUS  346, 0, 0
+  {
+   NET 357
+   VTX 344, 345
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  347, 0, 0
+  {
+   NET 293
+   VTX 345, 341
+  }
+  VTX  348, 0, 0
+  {
+   COORD (980,1040)
+  }
+  VTX  349, 0, 0
+  {
+   COORD (540,1040)
+  }
+  BUS  350, 0, 0
+  {
+   NET 362
+   VTX 348, 349
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  351, 0, 0
+  {
+   NET 362
+   VTX 349, 345
+  }
+  NET BUS  352, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTR(14:12)"
+   }
+  }
+  TEXT  353, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (687,930,834,959)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 342
+  }
+  NET BUS  357, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTR(31:25)"
+   }
+  }
+  TEXT  358, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (687,970,834,999)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 346
+  }
+  NET BUS  362, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTR(6:0)"
+   }
+  }
+  TEXT  363, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (700,1010,821,1039)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 350
+  }
+  VTX  367, 0, 0
+  {
+   COORD (700,700)
+  }
+  VTX  368, 0, 0
+  {
+   COORD (680,700)
+  }
+  WIRE  369, 0, 0
+  {
+   NET 186
+   VTX 367, 368
+  }
+  VTX  370, 0, 0
+  {
+   COORD (700,780)
+  }
+  VTX  371, 0, 0
+  {
+   COORD (660,780)
+  }
+  WIRE  372, 0, 0
+  {
+   NET 190
+   VTX 370, 371
+  }
+  TEXT  423, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1715,610,1906,639)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 229
+  }
+  NET BUS  461, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="ALU_Result(31:0)"
+   }
+  }
+  NET BUS  462, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="ALU_CONTROL(3:0)"
+   }
+  }
+  TEXT  463, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1402,826,1627,855)
+   ALIGN 4
+   MARGINS (1,1)
+   PARENT 62
+  }
+ }
+ 
+}
+
+PAGE ""
+{
+ PAGEHEADER
+ {
+  PAGESIZE (2200,1700)
+  MARGINS (200,200,200,200)
+  RECT (0,0,0,0)
+  VARIABLES
+  {
+   #BLOCKTABLE_PAGE="1"
+   #BLOCKTABLE_TEMPL="1"
+   #BLOCKTABLE_VISIBLE="0"
+   #MODIFIED="1069946976"
+  }
+ }
+ 
+ BODY
+ {
+  TEXT  467, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 5,1, (0,0,0)
+   TEXT "Created:"
+   RECT (1140,1386,1257,1439)
+   ALIGN 4
+   MARGINS (1,10)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,0,0,"Arial")
+  }
+  TEXT  468, 0, 0
+  {
+   PAGEALIGN 10
+   TEXT "$CREATIONDATE"
+   RECT (1310,1380,1980,1440)
+   ALIGN 4
+   MARGINS (1,1)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,0,0,"Arial")
+   UPDATE 0
+  }
+  TEXT  469, 0, 0
+  {
+   PAGEALIGN 10
+   TEXT "Title:"
+   RECT (1141,1444,1212,1497)
+   ALIGN 4
+   MARGINS (1,10)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,0,0,"Arial")
+  }
+  TEXT  470, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 5,1, (0,0,0)
+   TEXT "$TITLE"
+   RECT (1310,1440,1980,1500)
+   ALIGN 4
+   MARGINS (1,1)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,0,0,"Arial")
+   UPDATE 0
+  }
+  LINE  471, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (128,128,128)
+   POINTS ( (1130,1380), (2000,1380) )
+   FILL (1,(0,0,0),0)
+  }
+  LINE  472, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (128,128,128)
+   POINTS ( (1130,1440), (2000,1440) )
+   FILL (1,(0,0,0),0)
+  }
+  LINE  473, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (128,128,128)
+   POINTS ( (1300,1380), (1300,1500) )
+  }
+  LINE  474, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (128,128,128)
+   POINTS ( (2000,1500), (2000,1240), (1130,1240), (1130,1500), (2000,1500) )
+   FILL (1,(0,0,0),0)
+  }
+  TEXT  475, 0, 0
+  {
+   PAGEALIGN 10
+   TEXT 
+"(C)ALDEC. Inc\n"+
+"2260 Corporate Circle\n"+
+"Henderson, NV 89074"
+   RECT (1140,1260,1435,1361)
+   MARGINS (1,1)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,0,0,"Arial")
+   MULTILINE
+  }
+  LINE  476, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (128,128,128)
+   POINTS ( (1440,1240), (1440,1380) )
+  }
+  LINE  477, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,4, (0,4,255)
+   POINTS ( (1616,1304), (1682,1304) )
+   FILL (0,(0,4,255),0)
+  }
+  LINE  478, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (0,4,255)
+   POINTS ( (1585,1300), (1585,1300) )
+   FILL (0,(0,4,255),0)
+  }
+  LINE  479, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,3, (0,4,255)
+   POINTS ( (1634,1304), (1650,1264) )
+   FILL (0,(0,4,255),0)
+  }
+  TEXT  480, -4, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 5,0, (49,101,255)
+   TEXT "ALDEC"
+   RECT (1663,1246,1961,1348)
+   MARGINS (1,1)
+   COLOR (0,4,255)
+   FONT (36,0,0,700,0,0,0,"Arial")
+  }
+  LINE  481, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,3, (0,4,255)
+   POINTS ( (1576,1264), (1551,1327) )
+   FILL (0,(0,4,255),0)
+  }
+  BEZIER  482, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,3, (0,4,255)
+   FILL (0,(0,4,255),0)
+   ORIGINS ( (1583,1290), (1616,1304), (1583,1315), (1583,1290) )
+   CONTROLS (( (1607,1290), (1615,1289)),( (1613,1315), (1610,1315)),( (1583,1307), (1583,1302)) )
+  }
+  LINE  483, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,4, (0,4,255)
+   POINTS ( (1495,1311), (1583,1311) )
+   FILL (0,(0,4,255),0)
+  }
+  LINE  484, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,4, (0,4,255)
+   POINTS ( (1502,1294), (1583,1294) )
+   FILL (0,(0,4,255),0)
+  }
+  LINE  485, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (0,4,255)
+   POINTS ( (1688,1271), (1511,1271) )
+   FILL (0,(0,4,255),0)
+  }
+  LINE  486, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (0,4,255)
+   POINTS ( (1686,1278), (1508,1278) )
+   FILL (0,(0,4,255),0)
+  }
+  LINE  487, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (0,4,255)
+   POINTS ( (1700,1286), (1506,1286) )
+   FILL (0,(0,4,255),0)
+  }
+  LINE  488, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (0,4,255)
+   POINTS ( (1702,1294), (1510,1294) )
+   FILL (0,(0,4,255),0)
+  }
+  LINE  489, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (0,4,255)
+   POINTS ( (1615,1302), (1499,1302) )
+   FILL (0,(0,4,255),0)
+  }
+  LINE  490, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (0,4,255)
+   POINTS ( (1680,1311), (1495,1311) )
+   FILL (0,(0,4,255),0)
+  }
+  LINE  491, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (0,4,255)
+   POINTS ( (1673,1319), (1492,1319) )
+   FILL (0,(0,4,255),0)
+  }
+  TEXT  492, 0, 0
+  {
+   PAGEALIGN 10
+   TEXT "The Design Verification Company"
+   RECT (1482,1336,1934,1370)
+   MARGINS (1,1)
+   COLOR (0,4,255)
+   FONT (12,0,0,700,1,0,0,"Arial")
+  }
+  LINE  493, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (0,4,255)
+   POINTS ( (1667,1327), (1489,1327) )
+   FILL (0,(0,4,255),0)
+  }
+  LINE  494, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 0,1, (0,4,255)
+   POINTS ( (1690,1264), (1514,1264) )
+   FILL (0,(0,4,255),0)
+  }
+ }
+ 
+}
+

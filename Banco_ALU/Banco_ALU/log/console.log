@@ -1,0 +1,50 @@
+# Design Explorer: Shortcut to "C:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\Banco_ALU.aws" design added.
+acom -reorder -work Banco_ALU -2002  $DSN/src/bancoderegistros.vhd $DSN/src/pruebas.bde $DSN/src/control_decoder.vhd $DSN/src/alu.vhd
+# Compile with File Reorder...
+# DRC: Checking file 'C:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\Banco_ALU\src\pruebas.bde'.
+# DRC: Warning: pruebas.bde - 0 error(s), 2 warning(s)
+# DRC: DRC process completed in 1 second(s).
+# DRC: The results have been written to the log file. Double click on this line to view the log.
+# Generating C:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\Banco_ALU\compile\pruebas.vhd from C:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\Banco_ALU\src\pruebas.bde ...
+# Generation successful
+# File: C:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\Banco_ALU\src\bancoderegistros.vhd
+# Compile Entity "BancoDeRegistros"
+# Compile Architecture "BancoDeRegistros" of Entity "BancoDeRegistros"
+# File: .\pruebas.vhd
+# Compile Entity "PRUEBAS"
+# Compile Architecture "PRUEBAS" of Entity "PRUEBAS"
+# File: C:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\Banco_ALU\src\control_decoder.vhd
+# Compile Entity "control_decoder"
+# Compile Architecture "Behavioral" of Entity "control_decoder"
+# File: C:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\Banco_ALU\src\alu.vhd
+# Compile Entity "alu_32bit"
+# Compile Architecture "Behavioral" of Entity "alu_32bit"
+# Incorrect order of units detected.
+# Automatic reorder and incremental recompilation of required units in progress.
+# Top-level unit(s) detected:
+# Entity => PRUEBAS
+# File: .\pruebas.vhd
+# Compile Architecture "PRUEBAS" of Entity "PRUEBAS"
+# Compile success 0 Errors 0 Warnings  Analysis time :  0.5 [s]
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+asim -advdataflow  pruebas pruebas
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+# asim: Stack memory: 32MB
+# asim: Retval memory: 32MB
+# KERNEL: Main thread initiated.
+# KERNEL: Kernel process initialization phase.
+# KERNEL: Time resolution set to 1ps.
+# ELAB2: Elaboration final pass...
+# ELAB2: Create instances ...
+# ELAB2: Create instances complete.
+# ELAB2: Elaboration final pass complete - time: 0.0 [s].
+# KERNEL: Kernel process initialization done.
+# Allocation: Simulator allocated 1905 kB (elbread=1023 elab2=598 kernel=283 sdf=0)
+#  04:27 p. m., miércoles, 30 de septiembre de 2026
+#  Simulation has been initialized
+#  Selected Top-Level: pruebas (pruebas)
+#  Simulation has been stopped

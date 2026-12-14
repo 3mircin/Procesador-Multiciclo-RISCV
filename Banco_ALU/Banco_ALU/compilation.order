@@ -1,0 +1,4 @@
+.\src\control_decoder.vhd
+.\src\ALU.vhd
+.\src\bancoderegistros.vhd
+.\src\PRUEBAS.bde

@@ -1,0 +1,38 @@
+724
+~E 1 "./src/data_memory.vhd" 5 data_memory
+~A 1 "./src/data_memory.vhd" 15 behavioral
+~E 1 "./src/Conca.vhd" 4 conca
+~A 1 "./src/Conca.vhd" 12 behavioral
+~E 1 "./src/bancoderegistros.vhd" 5 bancoderegistros
+~A 1 "./src/bancoderegistros.vhd" 18 behavioral
+~A 1 "./src/bancoderegistros.vhd" 27 bancoderegistros
+~E 1 "./src/ALU.vhd" 5 alu_32bit
+~A 1 "./src/ALU.vhd" 14 behavioral
+~E 1 "./src/branch_imm_gen.vhd" 4 branch_imm_gen
+~A 1 "./src/branch_imm_gen.vhd" 12 behavioral
+~E 1 "./src/control_decoder.vhd" 4 control_decoder
+~A 1 "./src/control_decoder.vhd" 13 behavioral
+~E 1 "./src/Const_4.vhd" 4 const_4_gen
+~A 1 "./src/Const_4.vhd" 10 behavioral
+~E 1 "./src/CONTROL MEJORADO.vhd" 4 control_decoder_mejorado
+~A 1 "./src/CONTROL MEJORADO.vhd" 20 behavioral
+~E 1 "./src/mux2to1_32bit.vhd" 4 mux2to1_32bit
+~A 1 "./src/mux2to1_32bit.vhd" 13 behavioral
+~E 1 "./src/instruction_memory_2.vhd" 5 instruction_memory_2
+~A 1 "./src/instruction_memory_2.vhd" 12 behavioral
+~E 1 "./src/instruction_memory.vhd" 5 instruction_memory
+~A 1 "./src/instruction_memory.vhd" 12 rtl
+~E 1 "./src/mux2to1_1bit.vhd" 4 mux2to1_1bit
+~A 1 "./src/mux2to1_1bit.vhd" 13 behavioral
+~E 1 "./compile/PRUEBAS.vhd" 25 pruebas
+~A 1 "./compile/PRUEBAS.vhd" 33 pruebas
+~E 1 "./src/pc_adder.vhd" 5 pc_adder
+~A 1 "./src/pc_adder.vhd" 13 behavioral
+~E 1 "./src/mux2to1_5bit.vhd" 4 mux2to1_5bit
+~A 1 "./src/mux2to1_5bit.vhd" 13 behavioral
+~E 1 "./src/pc_register.vhd" 4 pc_register
+~A 1 "./src/pc_register.vhd" 13 behavioral
+~E 1 "./src/signal_extension.vhd" 4 sign_extension
+~A 1 "./src/signal_extension.vhd" 11 behavioral
+~E 1 "./compile/TOP2.vhd" 25 top2
+~A 1 "./compile/TOP2.vhd" 32 top2

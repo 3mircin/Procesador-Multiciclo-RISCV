@@ -1,0 +1,277 @@
+timestamp=1797003468353
+
+[alu_32bit]
+A/behavioral=A/Behavioral 21|./src/alu.vhd|14|1*2675131
+B/behavioral=3*1427778
+I=0*1051516
+I/behavioral=I/Behavioral 0*1053113
+M=11|0|v147|1795498213804|./src/alu.vhd|0*1051117*0x6b3d2072692c1c76f66b47cf7b5c1e1ff5002df5|0*1051446*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003465805|./src/alu.vhd|0*1051681*0xed0b0c8c388cba46547ef3d14a1d820241021260|0*1053029*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/alu.vhd|5
+S/alu_32bit=40|0|2*38771
+
+[bancoderegistros]
+A/bancoderegistros=+21|./src/bancoderegistros.vhd|27|1*35139
+A/behavioral=A/Behavioral 21|./src/bancoderegistros.vhd|18|1*2686474
+B/behavioral=3*1449743
+H/bancoderegistros=0*61444
+I=0*1045364
+I/behavioral=I/Behavioral 0*1046178
+M=11|0|v147|1795498213451|./src/bancoderegistros.vhd|0*1044814*0x984c3e4556c912fbc7650c18b800a093cfdec1b1|0*1045274*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003466217|./src/bancoderegistros.vhd|0*1045536*0xe517c97e589be7ba4078ebb5e6874b552bee99d5|0*1046074*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/bancoderegistros.vhd|5
+S/bancoderegistros=S/BancoDeRegistros 40|0|2*2081
+
+[branch_imm_gen]
+A/behavioral=A/Behavioral 21|./src/branch_imm_gen.vhd|13|1*2677994
+B/behavioral=3*1433696
+I=0*1118090
+I/behavioral=I/Behavioral 0*1119473
+M=11|0|v147|1796011995094|./src/branch_imm_gen.vhd|0*1117671*0x45c48f794d039aa2bcf4b535cf1e372fa194430b|0*1118004*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003465933|./src/branch_imm_gen.vhd|0*1118957*0x7a119d2215e91703fd875a30ecc81d429dcd7165|0*1119373*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/branch_imm_gen.vhd|5
+S/branch_imm_gen=40|0|2*30607
+
+[conca]
+A/behavioral=A/Behavioral 21|./src/conca.vhd|12|1*2684950
+B/behavioral=3*1449158
+I=0*1077013
+I/behavioral=I/Behavioral 0*1077358
+M=11|0|v147|1795498216555|./src/conca.vhd|0*1076684*0x709bdb9e68bcacc4c5abe07d9cb6fb9626e448eb|0*1076945*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003466153|./src/conca.vhd|0*1077112*0xc26417c9f586ef6418c515fd41e1b515ac42e3a4|0*1077276*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/conca.vhd|4
+S/conca=40|0|2*36590
+
+[const_4_gen]
+A/behavioral=A/Behavioral 21|./src/const_4.vhd|10|1*2680380
+B/behavioral=3*1436222
+I=0*1077890
+I/behavioral=I/Behavioral 0*1078293
+M=11|0|v147|1795498216651|./src/const_4.vhd|0*1077612*0x1f76139e5492128bf3103253d6d3cbc8b08cfdc8|0*1077814*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003465998|./src/const_4.vhd|0*1077995*0x127b655db91143b8019ccd7f884e2da0871bef5a|0*1078203*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/const_4.vhd|4
+S/const_4_gen=40|0|2*38034
+
+[control_decoder]
+A/behavioral=A/Behavioral 21|./src/control_decoder.vhd|13|1*2712068
+B/behavioral=3*1459620
+I=0*1049817
+I/behavioral=I/Behavioral 0*1050754
+M=11|0|v147|1795498213702|./src/control_decoder.vhd|0*1049390*0xead7cd6e0bf96bc02aff861c0f974c73325eeeff|0*1049729*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003467348|./src/control_decoder.vhd|0*1049926*0x814ff27936adc77a4d931229060920e2963a4051|0*1050652*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/control_decoder.vhd|4
+S/control_decoder=40|0|2*5152
+
+[control_decoder_mejorado]
+A/behavioral=A/Behavioral 21|./src/control mejorado.vhd|20|1*2681524
+B/behavioral=3*1436579
+I=0*1061726
+I/behavioral=I/Behavioral 0*1064341
+M=11|0|v147|1795498215098|./src/control mejorado.vhd|0*1061080*0xbd93f09879634b88f4a13d1048fb646e153ff825|0*1061628*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003466067|./src/control mejorado.vhd|0*1061844*0xf8413cf23a72d29d5f762d6827fa031bd9ed5515|0*1064229*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/control mejorado.vhd|4
+S/control_decoder_mejorado=40|0|2*23148
+
+[control_multiciclo]
+A/behavioral=A/Behavioral 23|.\src\control_multiciclo.asf|10000|1*2765363
+B/behavioral=3*1467938
+I=0*1205201
+I/behavioral=I/Behavioral 0*1301910
+M=11|0|v147|1796236688752|./src/control_multiciclo.vhd|0*1204378*0x07d679e3dd638f7229860cbb94da02b9c0482a69|0*1205107*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003468018|./src/control_multiciclo.vhd|0*1298166*0xec73cf80784ee28e3e3e4a76f9f2cb4321d9dcd2|0*1301802*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/control_multiciclo.vhd|4
+S/control_multiciclo=40|0|2*52177
+
+[data_memory]
+A/behavioral=A/Behavioral 21|./src/data_memory.vhd|15|1*2689605
+B/behavioral=3*1451921
+I=0*1067357
+I/behavioral=I/Behavioral 0*1068351
+M=11|0|v147|1795498215665|./src/data_memory.vhd|0*1066914*0x8edca44bec0679727a311819b38e7823a27872a3|0*1067277*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003466294|./src/data_memory.vhd|0*1067524*0x85aff28a3e853a36f23ab2fbbc471d3b68cdba8f|0*1068257*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/data_memory.vhd|5
+S/data_memory=40|0|2*15380
+
+[instruction_memory]
+A/rtl=21|./src/instruction_memory.vhd|12|1*2699501
+B/rtl=3*1455565
+I=0*1070205
+I/rtl=0*1071582
+M=11|0|v147|1795498215942|./src/instruction_memory.vhd|0*1069818*0xe89babdd78323496b3ea9feb725e352e90051f79|0*1070111*0x7bd7e13dc0415552f89596087806a8cf
+M/rtl=21|0|v147|1797003466601|./src/instruction_memory.vhd|0*1070379*0xd212be78533b53efcc2b9e39681d3b65a8a38f2e|0*1071481*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/instruction_memory.vhd|5
+S/instruction_memory=40|0|2*27872
+
+[instruction_memory_2]
+A/behavioral=A/Behavioral 21|./src/instruction_memory_2.vhd|12|1*2692594
+B/behavioral=3*1454119
+I=0*1079010
+I/behavioral=I/Behavioral 0*1080658
+M=11|0|v147|1795498216750|./src/instruction_memory_2.vhd|0*1078611*0x8cde6bd4d1fb9565bb392d27df48c80365e58977|0*1078912*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003466356|./src/instruction_memory_2.vhd|0*1079186*0xf89b0527fab495ceadcf5fd1ed077ab3653556f2|0*1080546*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/instruction_memory_2.vhd|5
+S/instruction_memory_2=40|0|2*40823
+
+[memoria_unificada]
+A/behavioral=A/Behavioral 21|./src/memoria_unificada.vhd|16|1*2721365
+A/structural=+21|./src/memoria_unificada.vhd|15|1*1012180
+B/behavioral=3*1463366
+I=0*1113564
+I/behavioral=I/Behavioral 0*1288605
+M=11|0|v147|1796010456888|./src/memoria_unificada.vhd|0*1113064*0x7554594eb075908012d7e8e61ca86dd56bdfa680|0*1113472*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003467485|./src/memoria_unificada.vhd|0*1284212*0xfb20abe801f1d25039eb8cc512ae71e17eb9788d|0*1288499*0x7bd7e13dc0415552f89596087806a8cf
+M/structural=M/Structural 21|0|v147|1795505506912|./src/memoria_unificada.vhd|0*1093047*0xa0522bec44dc962fb915c1fafa82bc3913cd8940|0*1093637*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/memoria_unificada.vhd|5
+S/memoria_unificada=40|0|2*46583
+
+[multiciclo]
+A/multiciclo=A/MultiCiclo 24|.\src\MultiCiclo.bde|10000|1*2738670
+B/multiciclo=3*1466272
+I=0*1127619
+I/multiciclo=I/MultiCiclo 0*1297215
+M=11|0|v147|1796013794460|./compile/multiciclo.vhd|0*1127327*0xbf3e8891f7a7512db7b14caf60b16e7fada76919|0*1127537*0x7bd7e13dc0415552f89596087806a8cf
+M/multiciclo=M/MultiCiclo 21|0|v147|1797003467914|./compile/multiciclo.vhd|0*1288789*0xab8b57267fd5b6ef4d0523b287936a24f647fade|0*1297119*0x7bd7e13dc0415552f89596087806a8cf
+R=./compile/multiciclo.vhd|25
+
+[mux2to1_1bit]
+A/behavioral=A/Behavioral 21|./src/mux2to1_1bit.vhd|13|1*2698414
+B/behavioral=3*1455064
+I=0*1072279
+I/behavioral=I/Behavioral 0*1072658
+M=11|0|v147|1795498216069|./src/mux2to1_1bit.vhd|0*1071946*0x448049813850a91afe2e08484e21d3e9a0431864|0*1072197*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003466454|./src/mux2to1_1bit.vhd|0*1072385*0x6bb75ae23c8982d379ca4e70484953d816c3f54c|0*1072562*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/mux2to1_1bit.vhd|4
+S/mux2to1_1bit=40|0|2*28953
+
+[mux2to1_32bit]
+A/behavioral=A/Behavioral 21|./src/mux2to1_32bit.vhd|13|1*2710488
+B/behavioral=3*1459119
+I=0*1065079
+I/behavioral=I/Behavioral 0*1065464
+M=11|0|v147|1795498215272|./src/mux2to1_32bit.vhd|0*1064698*0xcc9b0d8ff10d0abe8ddcdc7d5c2d32e8a7375169|0*1064995*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003467246|./src/mux2to1_32bit.vhd|0*1065186*0x87ce68ad8de9cf9113bdfff578ef8a2da5197b95|0*1065366*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/mux2to1_32bit.vhd|4
+S/mux2to1_32bit=40|0|2*9025
+
+[mux2to1_5bit]
+A/behavioral=A/Behavioral 21|./src/mux2to1_5bit.vhd|13|1*2704384
+B/behavioral=3*1456455
+I=0*1069126
+I/behavioral=I/Behavioral 0*1069505
+M=11|0|v147|1795498215825|./src/mux2to1_5bit.vhd|0*1068751*0x19b8d84650e220c231d1d7b17c48dc2836a6d58e|0*1069044*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003466705|./src/mux2to1_5bit.vhd|0*1069232*0x2ae922a1b41ad33f38a68bf89e6e9abc7f6156be|0*1069409*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/mux2to1_5bit.vhd|4
+S/mux2to1_5bit=40|0|2*21428
+
+[mux4to1_32bit]
+A/behavioral=A/Behavioral 21|./src/mux4to1_32bit.vhd|15|1*2770397
+B/behavioral=3*1485929
+I=0*1112198
+I/behavioral=I/Behavioral 0*1112639
+M=11|0|v147|1795535760001|./src/,ux4to1_32bit.vhd|0*1111735*0x30a2fa89d959e04d2e7c1ad6ad00853c047041f5|0*1112114*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003468223|./src/,ux4to1_32bit.vhd|0*1112305*0x8eeb1a7c5cbadbfd2863c3825e18a73ef9ab66f4|0*1112541*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/,ux4to1_32bit.vhd|4
+S/mux4to1_32bit=40|0|2*49353
+
+[pc_adder]
+A/behavioral=A/Behavioral 21|./src/pc_adder.vhd|13|1*2708887
+B/behavioral=3*1458534
+I=0*1074651
+I/behavioral=I/Behavioral 0*1075120
+M=11|0|v147|1795498216319|./src/pc_adder.vhd|0*1074279*0xd9f80dbff50fb03410c7868880f936d4304ae5e7|0*1074577*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003467062|./src/pc_adder.vhd|0*1074815*0xfab932c9770d1bf38e2bfdcfaee9af3feb79f4f0|0*1075032*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/pc_adder.vhd|5
+S/pc_adder=40|0|2*32042
+
+[pc_register]
+A/behavioral=A/Behavioral 21|./src/pc_register.vhd|14|1*2705953
+B/behavioral=3*1456956
+I=0*1081474
+I/behavioral=I/Behavioral 0*1081947
+M=11|0|v147|1795498553554|./src/pc_register.vhd|0*1081086*0x9b368f0191c984f04919678385b90b1a069963f0|0*1081394*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003466797|./src/pc_register.vhd|0*1081579*0x70f183235c8ca6f47fce8365e346f81421593810|0*1081853*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/pc_register.vhd|4
+S/pc_register=40|0|2*44234
+
+[pruebas]
+A/pruebas=A/PRUEBAS 24|.\src\PRUEBAS.bde|10000|1*2714388
+I=0*1046837
+I/pruebas=I/PRUEBAS 0*1284148
+M=11|0|v147|1795498213663|./compile/pruebas.vhd|0*1046529*0x0f1cd684d56606b4dcc34f5a708e8669f84880a3|0*1046761*0x7bd7e13dc0415552f89596087806a8cf
+R=./compile/pruebas.vhd|25
+
+[reg_32bit_en]
+A/behavioral=A/Behavioral 21|./src/pc_register.vhd|14|1*847603
+B/behavioral=3*216263
+I=0*1075908
+I/behavioral=I/Behavioral 0*1076368
+M=11|0|v147|1795498216443|./src/pc_register.vhd|0*1075528*0xac2a172606b0aa85346c7d76789c4fb39874a938|0*1075827*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1795498270161|./src/pc_register.vhd|0*1076014*0xe4062468598d73c59bf4feaa6955e8db40958013|0*1076273*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/pc_register.vhd|4
+S/reg_32bit_en=40|0|2*41906
+
+[sign_extension]
+A/behavioral=A/Behavioral 21|./src/signal_extension.vhd|11|1*2707595
+B/behavioral=3*1457925
+I=0*1066115
+I/behavioral=I/Behavioral 0*1066526
+M=11|0|v147|1795498215459|./src/signal_extension.vhd|0*1065770*0xc9fb20de5bf0c9078488aee5ea8eedff11da252a|0*1066027*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1797003466921|./src/signal_extension.vhd|0*1066223*0x3c04ffaaa07daae4de205a8365ccc5fa13afe874|0*1066424*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/signal_extension.vhd|4
+S/sign_extension=40|0|2*10749
+
+[top2]
+B/top2=3*288577
+I=0*1053677
+I/top2=I/TOP2 0*1091213
+M=11|0|v147|1795498213969|./compile/top2.vhd|0*1053418*0xb2d841c6fb7b7b4d155c65ee58080df347daf392|0*1053607*0x7bd7e13dc0415552f89596087806a8cf
+R=./compile/top2.vhd|25
+
+[~A]
+./compile/PRUEBAS.vhd~PRUEBAS=60|0*18721*18965
+./compile/PRUEBAS.vhd~PRUEBASPRUEBAS=60|0*456407*458873
+./compile/TOP2.vhd~TOP2=60|0*529731*529924
+./compile/TOP2.vhd~TOP2TOP2=60|0*1029646*1037492
+./src/ALU.vhd~Behavioralalu_32bit=60|0*653537*654796
+./src/ALU.vhd~alu_32bit=60|0*652455*652818
+./src/CONTROL MEJORADO.vhd~Behavioralcontrol_decoder_mejorado=60|0*504059*506722
+./src/CONTROL MEJORADO.vhd~control_decoder_mejorado=60|0*502708*503302
+./src/Conca.vhd~Behavioralconca=60|0*525599*525761
+./src/Conca.vhd~conca=60|0*525158*525443
+./src/Const_4.vhd~Behavioralconst_4_gen=60|0*528467*528637
+./src/Const_4.vhd~const_4_gen=60|0*528093*528303
+./src/bancoderegistros.vhd~BancoDeRegistrosBancoDeRegistros=60|0*63660*64448
+ModifyID=3683
+Version=73
+
+[~MFT]
+0=1267|0Banco_ALU.mgf|1301910|1139117
+1=1118|1Banco_ALU.mgf|2770397|2209369
+2=31|2Banco_ALU.mgf|52177|14840
+3=1067|3Banco_ALU.mgf|1485929|1425609
+
+[~U]
+alu_32bit=11|0*1050874||0x3
+bancoderegistros=11|0*1044461||0x3
+branch_imm_gen=11|0*1117435||0x3
+conca=11|0*1076485||0x3
+const_4_gen=11|0*1077468||0x3
+control_decoder=11|0*1049126||0x3
+control_decoder_mejorado=11|0*1060609||0x3
+control_multiciclo=11|0*1203732||0x3
+data_memory=11|0*1066645||0x3
+instruction_memory=11|0*1069622||0x3
+instruction_memory_2=11|0*1078409||0x3
+memoria_unificada=11|0*1112757||0x3
+multiciclo=11|0*1127182|
+mux2to1_1bit=11|0*1071760||0x3
+mux2to1_32bit=11|0*1064470||0x3
+mux2to1_5bit=11|0*1068529||0x3
+mux4to1_32bit=11|0*1111431||0x3
+pc_adder=11|0*1074070||0x3
+pc_register=11|0*1080845||0x3
+pruebas=11|0*1046361|
+reg_32bit_en=11|0*1075295||0x3
+sign_extension=11|0*1065582||0x3
+top2=11|0*1053289|
+

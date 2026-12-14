@@ -1,0 +1,6 @@
+MESSAGE "Loading State Diagram data..."
+MESSAGE "Generating c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\compile\control_multiciclo.vhd from c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_multiciclo.asf"
+MESSAGE "Synthesis attributes will be generated for Synopsys FPGA Express"
+WARNING FSM2HDL_3127 "The default state is not empty, the coverage pragma has been omited." "c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_multiciclo.asf" 0
+MESSAGE "Generating interface file..."
+MESSAGE "HDL code generation completed. 0 error(s), 1 warning(s)"

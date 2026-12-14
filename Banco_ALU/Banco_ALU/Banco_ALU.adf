@@ -1,0 +1,50 @@
+[Project]
+Current Flow=Multivendor
+VCS=0
+version=1
+Current Config=compile
+
+[Configurations]
+compile=banco_alu
+
+[Library]
+Banco_ALU=.\Banco_ALU.lib
+
+[$LibMap$]
+Banco_ALU=.
+Active_lib=
+
+[Settings]
+FLOW_TYPE=HDL
+LANGUAGE=VHDL
+SYNTH_TOOL=<none>
+IMPL_TOOL=<none>
+FAMILY=
+FLOWTOOLS=ONLY_IMPL
+HESPrepare=0
+REFRESH_FLOW=1
+
+[IMPLEMENTATION]
+UCF=
+
+[HierarchyViewer]
+SortInfo=u
+HierarchyInformation=pruebas|pruebas|0 
+ShowHide=ShowTopLevel
+Selected=
+
+[Files]
+/control_decoder.vhd=-1
+/ALU.vhd=-1
+/bancoderegistros.vhd=-1
+/PRUEBAS.bde=-1
+
+[Files.Data]
+.\src\control_decoder.vhd=VHDL Source Code
+.\src\ALU.vhd=VHDL Source Code
+.\src\bancoderegistros.vhd=VHDL Source Code
+.\src\PRUEBAS.bde=Block Diagram
+
+[file_out:/PRUEBAS.bde]
+/..\compile\pruebas.vhd=-1
+

@@ -1,0 +1,59 @@
+timestamp=1790807264862
+
+[alu_32bit]
+A/behavioral=A/Behavioral 21|./src/alu.vhd|15|1*37107
+B/behavioral=3*17614
+I=0*53018
+I/behavioral=I/Behavioral 0*54536
+M=11|0|v147|1790807264736|./src/alu.vhd|0*52597*0x39527e2a7aa50e8317f7d067f3f45549d5b05671|0*52948*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1790807264748|./src/alu.vhd|0*53183*0xf735069e58fb6253079c37cf2c8a75c2da630f29|0*54452*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/alu.vhd|5
+S/alu_32bit=40|0|2*0
+
+[bancoderegistros]
+A/bancoderegistros=A/BancoDeRegistros 21|./src/bancoderegistros.vhd|27|1*24132
+B/bancoderegistros=3*11384
+I=0*46546
+I/bancoderegistros=I/BancoDeRegistros 0*47615
+M=11|0|v147|1790807264377|./src/bancoderegistros.vhd|0*45996*0x984c3e4556c912fbc7650c18b800a093cfdec1b1|0*46456*0x7bd7e13dc0415552f89596087806a8cf
+M/bancoderegistros=M/BancoDeRegistros 21|0|v147|1790807264379|./src/bancoderegistros.vhd|0*46718*0xbb37408757a33bc24aaf212eb877ecd2ff58b15d|0*47505*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/bancoderegistros.vhd|5
+S/bancoderegistros=S/BancoDeRegistros 40|0|2*2081
+
+[control_decoder]
+A/behavioral=A/Behavioral 21|./src/control_decoder.vhd|13|1*34787
+B/behavioral=3*13868
+I=0*51275
+I/behavioral=I/Behavioral 0*52212
+M=11|0|v147|1790807264639|./src/control_decoder.vhd|0*50848*0xead7cd6e0bf96bc02aff861c0f974c73325eeeff|0*51187*0x7bd7e13dc0415552f89596087806a8cf
+M/behavioral=M/Behavioral 21|0|v147|1790807264645|./src/control_decoder.vhd|0*51384*0x814ff27936adc77a4d931229060920e2963a4051|0*52110*0x7bd7e13dc0415552f89596087806a8cf
+R=./src/control_decoder.vhd|4
+S/control_decoder=40|0|2*5152
+
+[pruebas]
+A/pruebas=24|.\src\PRUEBAS.bde|10000|1*40130
+I=0*48280
+I/pruebas=0*54712
+M=11|0|v147|1790807264604|./compile/pruebas.vhd|0*47972*0x0f1cd684d56606b4dcc34f5a708e8669f84880a3|0*48204*0x7bd7e13dc0415552f89596087806a8cf
+R=./compile/pruebas.vhd|25
+
+[~A]
+./compile/PRUEBAS.vhd~PRUEBAS=60|0*18721*18965
+./compile/PRUEBAS.vhd~PRUEBASPRUEBAS=60|0*43086*45567
+./src/ALU.vhd~Behavioralalu_32bit=60|0*14348*15556
+./src/ALU.vhd~alu_32bit=60|0*13242*13629
+ModifyID=82
+Version=73
+
+[~MFT]
+0=77|0Banco_ALU.mgf|54712|18576
+1=14|1Banco_ALU.mgf|40130|23904
+2=2|2Banco_ALU.mgf|5152|0
+3=8|3Banco_ALU.mgf|17614|11384
+
+[~U]
+alu_32bit=11|0*52332||0x3
+bancoderegistros=11|0*45643||0x3
+control_decoder=11|0*50584||0x3
+pruebas=11|0*47804|
+

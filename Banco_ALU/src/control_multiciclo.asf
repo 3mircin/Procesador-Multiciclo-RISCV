@@ -1,0 +1,134 @@
+VERSION=1.21
+HEADER
+FILE="control_multiciclo.asf"
+FID=6b104832
+LANGUAGE=VHDL
+ENTITY="control_multiciclo"
+ARCHITECTURE="Behavioral"
+FREEOID=99
+"LIBRARIES=library ieee;\nuse ieee.std_logic_1164.all;"
+MULTIPLEARCHSTATUS=FALSE
+SYNTHESISATTRIBUTES=TRUE
+BLOCKTABLE_FILE=""
+BLOCKTABLE_TEMPL="0"
+BLOCKTABLE_VISIBLE="1"
+END
+BUNDLES
+B T "Declarations" 0,0,255 0 0 1 255,255,255 0 2444 0 0000 0 "Arial" 0
+B T "Conditions" 236,0,236 0 0 0 255,255,255 0 2444 0 0110 0 "Arial" 0
+B F "States" 0,0,0 0 0 1 0,255,0 1 3527 1480 0000 0 "Arial" 0
+B T "Actions" 0,0,0 0 0 1 255,255,255 0 2444 0 0000 0 "Arial" 0
+B T "Labels" 0,0,0 0 0 0 0,0,0 0 2444 0 0000 0 "Arial" 0
+B L "Transitions" 0,0,0 0 0 1 0,0,0 1 3527 1480 0000 0 "Arial" 0
+B F "Ports" 0,0,0 0 0 1 0,255,255 1 3527 1480 0000 0 "Arial" 0
+B L "Errors" 255,0,0 0 3 1 255,255,255 1 3527 1480 0000 0 "Arial" 0
+B T "State Labels" 0,0,0 0 0 0 0,0,0 0 2444 0 0000 0 "Arial" 4
+B F "Current State" 255,255,0 0 0 1 255,255,0 1 3527 1480 0000 0 "Arial" 0
+B T "Comments" 157,157,157 0 0 1 255,255,255 0 2444 0 0000 0 "Arial" 0
+B L "Info" 0,255,0 0 3 1 255,255,255 1 3527 1480 0000 0 "Arial" 0
+B F "Junction" 0,0,0 0 0 1 255,0,0 1 3527 1480 0000 0 "Arial" 0
+B F "Initial State Indicator" 0,0,0 0 0 1 240,140,40 1 3527 1480 0000 0 "Arial" 0
+B T "Alias" 0,128,0 0 0 1 255,255,255 0 2444 0 0000 0 "Arial" 0
+B F "Delay" 0,0,0 0 0 1 180,180,180 1 3527 1480 0000 0 "Arial" 0
+END
+INSTHEADER 1
+PAGE -6000,0 266000,521998
+MARGINS 0,0 0,0
+END
+OBJECTS
+G 1 0 0 TEXT 0,0,0 0 0 0 255,255,255 0 3527 1480 0000 0 "Arial" 0 | 97950,518998 1 0 0 "Entity: control_multiciclo\nArchitecture: Behavioral"
+L 5 6 0 TEXT "Labels" | 118950,510198 1 0 0 "imm_src"
+I 6 0 0 Builtin OutPort | 112950,510198 "'0'" ""
+L 7 8 0 TEXT "Labels" | 172925,510198 1 0 0 "result_src"
+I 8 0 0 Builtin OutPort | 166925,510198 "'0'" ""
+L 9 10 0 TEXT "Labels" | 11000,510198 1 0 0 "reset"
+I 10 0 2 Builtin InPort | 5000,510198 "" ""
+L 11 12 0 TEXT "Labels" | 118950,504898 1 0 0 "pc_write_cond"
+I 12 0 0 Builtin OutPort | 112950,504898 "'0'" ""
+L 13 14 0 TEXT "Labels" | 64975,510198 1 0 0 "opcode[6:0]"
+I 14 0 130 Builtin InPort | 58975,510198 "" ""
+L 15 16 0 TEXT "Labels" | 11000,504898 1 0 0 "funct3[2:0]"
+I 16 0 130 Builtin InPort | 5000,504898 "" ""
+L 17 18 0 TEXT "Labels" | 172925,504898 1 0 0 "alu_src_b[1:0]"
+I 18 0 128 Builtin OutPort | 166925,504898 "\"00\"" ""
+L 19 20 0 TEXT "Labels" | 118950,499598 1 0 0 "alu_control[3:0]"
+I 20 0 128 Builtin OutPort | 112950,499598 "" ""
+L 21 22 0 TEXT "Labels" | 172925,499598 1 0 0 "br_neg"
+I 22 0 0 Builtin OutPort | 166925,499598 "'0'" ""
+L 23 24 0 TEXT "Labels" | 64975,504898 1 0 0 "clk"
+I 24 0 3 Builtin InPort | 58975,504898 "" ""
+L 25 26 0 TEXT "Labels" | 118950,494298 1 0 0 "alu_src_a"
+I 26 0 0 Builtin OutPort | 112950,494298 "'0'" ""
+L 27 28 0 TEXT "Labels" | 172925,494298 1 0 0 "i_or_d"
+I 28 0 0 Builtin OutPort | 166925,494298 "'0'" ""
+L 29 30 0 TEXT "Labels" | 118950,488998 1 0 0 "pc_write"
+I 30 0 0 Builtin OutPort | 112950,488998 "'0'" ""
+L 31 32 0 TEXT "Labels" | 172925,488998 1 0 0 "pc_source"
+I 32 0 0 Builtin OutPort | 166925,488998 "'0'" ""
+L 33 34 0 TEXT "Labels" | 118950,483698 1 0 0 "ir_write"
+I 34 0 0 Builtin OutPort | 112950,483698 "'0'" ""
+L 35 36 0 TEXT "Labels" | 11000,499598 1 0 0 "funct7[6:0]"
+I 36 0 130 Builtin InPort | 5000,499598 "" ""
+L 37 38 0 TEXT "Labels" | 172925,483698 1 0 0 "reg_write"
+I 38 0 0 Builtin OutPort | 166925,483698 "'0'" ""
+L 39 40 0 TEXT "Labels" | 118950,478398 1 0 0 "mem_write"
+I 40 0 0 Builtin OutPort | 112950,478398 "'0'" ""
+I 41 0 128 Builtin Signal | 5000,474098 "\"00\"" ""
+L 42 41 0 TEXT "Labels" | 8000,474098 1 0 0 "alu_op_mode[1:0]"
+I 43 0 128 Builtin Signal | 5000,468798 "" ""
+L 44 43 0 TEXT "Labels" | 8000,468798 1 0 0 "concat_r[9:0]"
+A 45 0 1 TEXT "Actions" | 5000,462498 1 0 0 "concat_r <= funct7 & funct3;			\nprocess(alu_op_mode, concat_r, funct3, funct7)\n    begin\n        case alu_op_mode is\n            when \"00\" => alu_control <= \"0000\";\n            when \"01\" =>\n                case concat_r is\n                    when \"0000000000\" => alu_control <= \"0000\"; -- add\n                    when \"0100000000\" => alu_control <= \"0001\"; -- sub\n                    when \"0000000001\" => alu_control <= \"0010\"; -- sll\n                    when \"0000000010\" => alu_control <= \"0100\"; -- slt\n                    when \"0000000011\" => alu_control <= \"0110\"; -- sltu\n                    when \"0000000100\" => alu_control <= \"1000\"; -- xor\n                    when \"0000000101\" => alu_control <= \"1010\"; -- srl\n                    when \"0100000101\" => alu_control <= \"1011\"; -- sra\n                    when \"0000000110\" => alu_control <= \"1100\"; -- or\n                    when \"0000000111\" => alu_control <= \"1110\"; -- and\n                    when others       => alu_control <= \"0000\";\n                end case;\n            when \"10\" =>\n                case funct3 is\n                    when \"000\" => alu_control <= \"0000\"; -- addi\n                    when \"001\" => alu_control <= \"0010\"; -- slli\n                    when \"010\" => alu_control <= \"0100\"; -- slti\n                    when \"011\" => alu_control <= \"0110\"; -- sltui\n                    when \"100\" => alu_control <= \"1000\"; -- xori\n                    when \"101\" =>\n                        if funct7(5) = '1' then alu_control <= \"1011\";\n                        else alu_control <= \"1010\"; end if;\n                    when \"110\" => alu_control <= \"1100\"; -- ori\n                    when \"111\" => alu_control <= \"1110\"; -- andi\n                    when others => alu_control <= \"0000\";\n                end case;\n            when \"11\" =>\n                case funct3 is\n                    when \"000\" => alu_control <= \"0111\"; -- BEQ\n                    when \"001\" => alu_control <= \"0111\"; -- BNE\n                    when \"100\" => alu_control <= \"0100\"; -- BLT\n                    when \"110\" => alu_control <= \"0110\"; -- BLTU\n                    when others => alu_control <= \"0111\";\n                end case;\n            when others => alu_control <= \"0000\";\n        end case;\n    end process;"
+F 46 0 8 24 0 "" 0 RECT 0,0,0 0 0 1 255,255,255 0 | 3000,3000 235498,287898
+L 47 46 0 TEXT "Labels" | 6000,284898 1 0 0 "state"
+G 48 46 0 TEXT_C 0,0,0 0 0 1 255,255,0 1 3527 1480 0000 0 "Arial" 0 | 14000,278898 1 0 0 "clk"
+G 49 46 0 TEXT_CE 0,0,0 0 0 1 255,255,0 1 3527 1480 0000 0 "Arial" 0 | 14000,269898 1 0 0 "No clock enable"
+S 50 46 2 ELLIPSE "States" | 120000,232932 6500 6500
+L 51 50 0 TEXT "State Labels" | 120000,232932 1 0 0 "S0_FETCH"
+A 52 50 4 TEXT "Actions" | 161500,238932 1 0 0 "i_or_d      <= '0';\nir_write    <= '1';\nalu_src_a   <= '0';\nalu_src_b   <= \"01\";\nalu_op_mode <= \"00\";\npc_source   <= '0';\npc_write    <= '1';"
+S 53 46 4096 ELLIPSE "States" | 56000,209432 6500 6500
+L 54 53 0 TEXT "State Labels" | 56000,209432 1 0 0 "S1_DECODE"
+A 55 53 4 TEXT "Actions" | 28656,238541 1 0 0 "alu_src_a   <= '0';\nalu_src_b   <= \"11\";\nalu_op_mode <= \"00\";"
+S 56 46 8192 ELLIPSE "States" | 21500,149932 6500 6500
+L 57 56 0 TEXT "State Labels" | 21500,149932 1 0 0 "S2_EXEC_RI"
+A 58 56 4 TEXT "Actions" | -3000,212932 1 0 0 "alu_src_a <= '1';\nif opcode=\"0110011\" then\n	alu_src_b <= \"00\";\n	alu_op_mode <= \"01\";\nelse\n	alu_src_b <= \"10\";\n	alu_op_mode <= \"10\";\nend if;"
+S 59 46 12288 ELLIPSE "States" | 33500,82932 6500 6500
+L 60 59 0 TEXT "State Labels" | 33500,82932 1 0 0 "S3_WB_RI"
+A 61 59 4 TEXT "Actions" | 9000,51932 1 0 0 "result_src <= '0';\nreg_write  <= '1';"
+S 62 46 16384 ELLIPSE "States" | 86000,38932 6500 6500
+L 63 62 0 TEXT "State Labels" | 86000,38932 1 0 0 "S4_MEM_ADR"
+A 64 62 4 TEXT "Actions" | 99420,29736 1 0 0 "alu_src_a   <= '1';\nalu_src_b   <= \"10\";\nalu_op_mode <= \"00\";\nif opcode=\"0100011\" then\n	imm_src <= '1';\nelse\n	imm_src <= '0';\nend if;"
+S 65 46 20480 ELLIPSE "States" | 154000,38932 6500 6500
+L 66 65 0 TEXT "State Labels" | 154000,38932 1 0 0 "S5_MEM_READ"
+A 67 65 4 TEXT "Actions" | 185000,14432 1 0 0 "i_or_d <= '1';"
+S 68 46 24576 ELLIPSE "States" | 206500,82932 6500 6500
+L 69 68 0 TEXT "State Labels" | 206500,82932 1 0 0 "S6_WB_LOAD"
+A 70 68 4 TEXT "Actions" | 237500,58432 1 0 0 "result_src <= '1';\nreg_write  <= '1';"
+S 71 46 28672 ELLIPSE "States" | 218500,149932 6500 6500
+L 72 71 0 TEXT "State Labels" | 218500,149932 1 0 0 "S7_MEM_WRITE"
+A 73 71 4 TEXT "Actions" | 260000,155932 1 0 0 "i_or_d    <= '1';\nmem_write <= '1';"
+S 74 46 32768 ELLIPSE "States" | 184000,209432 6500 6500
+L 75 74 0 TEXT "State Labels" | 184000,209432 1 0 0 "S8_BRANCH"
+A 76 74 4 TEXT "Actions" | 225500,215432 1 0 0 "alu_src_a     <= '1';\nalu_src_b     <= \"00\";\nalu_op_mode   <= \"11\";\npc_source     <= '1';\npc_write_cond <= '1';\nif funct3=\"001\" then\n	br_neg <= '1';\nelse\n	br_neg <= '0';\nend if;"
+W 77 46 0 50 53 BEZIER "Transitions" | 113538,232239 100536,231764 71539,221210 61376,213085
+W 78 46 1 53 56 BEZIER "Transitions" | 50677,205703 39489,199058 21119,169380 22092,156404
+C 79 78 0 TEXT "Conditions" | 28509,177490 1 0 0 "or opcode=\"0010011\"opcode=\"0110011\""
+W 80 46 2 53 62 BEZIER "Transitions" | 57719,203166 61295,190669 84570,58374 85477,45406
+C 81 80 0 TEXT "Conditions" | 76341,102981 1 0 0 "or opcode=\"0000011\"opcode=\"0100011\""
+W 82 46 3 53 74 BEZIER "Transitions" | 62449,210238 75315,212104 164685,212104 177551,210238
+C 83 82 0 TEXT "Conditions" | 135179,211665 1 0 0 "opcode=\"1100011\""
+W 84 46 0 53 50 BEZIER "Transitions" | 62462,210125 75464,210601 104460,221153 114624,229279
+C 85 84 0 TEXT "Conditions" | 95614,219217 1 0 0 "@ELSE"
+W 86 46 0 56 59 BEZIER "Transitions" | 21129,143453 19485,130544 24842,100403 30900,88887
+W 87 46 0 59 50 BEZIER "Transitions" | 35668,89057 39707,101417 107177,218243 115783,227986
+W 88 46 0 62 65 BEZIER "Transitions" | 92327,37444 104751,33582 135249,33582 147673,37444
+C 89 88 0 TEXT "Conditions" | 126398,34688 1 0 0 "opcode=\"0000011\""
+W 90 46 0 62 71 BEZIER "Transitions" | 91447,42478 102434,49427 205301,135579 214054,145192
+C 91 90 0 TEXT "Conditions" | 170276,106917 1 0 0 "@ELSE"
+W 92 46 0 65 68 BEZIER "Transitions" | 159982,41473 172309,45641 196954,65930 202952,77487
+W 93 46 0 68 50 BEZIER "Transitions" | 203869,88874 198748,100823 131611,217267 123826,227678
+W 94 46 0 71 50 BEZIER "Transitions" | 214413,154984 206503,165302 137226,223795 125673,229761
+W 95 46 0 74 50 BEZIER "Transitions" | 178624,213085 168461,221210 139464,231764 126462,232239
+I 96 46 1024 Builtin Reset | 140000,252932
+W 97 46 0 96 50 BEZIER "Transitions" | 140000,252932 135125,248286 128116,243086 124116,237962
+C 98 97 0 TEXT "Conditions" | 129585,243673 1 0 0 "reset='1'"
+END

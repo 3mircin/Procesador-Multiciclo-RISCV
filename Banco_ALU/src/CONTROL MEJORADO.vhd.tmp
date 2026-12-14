@@ -1,0 +1,139 @@
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity control_decoder_mejorado is
+    port (
+        funct7      : in  std_logic_vector(6 downto 0); -- INSTR(31 downto 25)
+        funct3      : in  std_logic_vector(2 downto 0); -- INSTR(14 downto 12)
+        opcode      : in  std_logic_vector(6 downto 0); -- INSTR(6 downto 0)
+        alu_control : out std_logic_vector(3 downto 0); -- Operación para la ALU
+        alu_src     : out std_logic;                    -- 0 = Reg rs2, 1 = Inmediato
+        reg_write   : out std_logic;                    -- 1 = Escribe en Banco de Registros
+        mem_write   : out std_logic;                    -- 1 = Escribe en Memoria de Datos
+        result_src  : out std_logic;                    -- 0 = ALU_Result, 1 = ReadData de Memoria
+        imm_src     : out std_logic                     -- 0 = Inmediato Tipo I/L, 1 = Inmediato Tipo S
+    );
+end entity control_decoder_mejorado;
+
+architecture Behavioral of control_decoder_mejorado is
+    signal concat_control : std_logic_vector(16 downto 0);
+begin
+
+    concat_control <= funct7 & funct3 & opcode;
+
+    process(opcode, funct3, funct7, concat_control)
+    begin
+        -- Valores por defecto (Seguridad)
+        alu_control <= "0000";
+        alu_src     <= '0';
+        reg_write   <= '0';
+        mem_write   <= '0';
+        result_src  <= '0';
+        imm_src     <= '0'; -- Por defecto selecciona el formato Tipo I / Load
+
+        case opcode is
+
+            ------------------------------------------------------------------
+            -- INSTRUCCIONES TIPO R (opcode = "0110011")
+            ------------------------------------------------------------------
+            when "0110011" =>
+                alu_src    <= '0';
+                reg_write  <= '1';
+                mem_write  <= '0';
+                result_src <= '0';
+                imm_src    <= '0';
+                case concat_control(16 downto 7) is
+                    when "0000000000" => alu_control <= "0000"; -- add
+                    when "0100000000" => alu_control <= "0001"; -- sub
+                    when "0000000001" => alu_control <= "0010"; -- sll
+                    when "0000000010" => alu_control <= "0100"; -- slt
+                    when "0000000011" => alu_control <= "0110"; -- sltu
+                    when "0000000100" => alu_control <= "1000"; -- xor
+                    when "0000000101" => alu_control <= "1010"; -- srl
+                    when "0100000101" => alu_control <= "1011"; -- sra
+                    when "0000000110" => alu_control <= "1100"; -- or
+                    when "0000000111" => alu_control <= "1110"; -- and
+                    when others       => alu_control <= "0000";
+                end case;
+
+            ------------------------------------------------------------------
+            -- INSTRUCCIONES TIPO I ARITMÉTICAS/LÓGICAS (opcode = "0010011")
+            ------------------------------------------------------------------
+            when "0010011" =>
+                alu_src    <= '1';
+                reg_write  <= '1';
+                mem_write  <= '0';
+                result_src <= '0';
+                imm_src    <= '0';
+                case funct3 is
+                    when "000" => alu_control <= "0000"; -- addi
+                    when "001" => alu_control <= "0010"; -- slli
+                    when "010" => alu_control <= "0100"; -- slti
+                    when "011" => alu_control <= "0110"; -- sltui
+                    when "100" => alu_control <= "1000"; -- xori
+                    when "101" => 
+                        if funct7(5) = '1' then
+                            alu_control <= "1011"; -- srai
+                        else
+                            alu_control <= "1010"; -- srli
+                        end if;
+                    when "110" => alu_control <= "1100"; -- ori
+                    when "111" => alu_control <= "1110"; -- andi
+                    when others => alu_control <= "0000";
+                end case;
+
+            ------------------------------------------------------------------
+            -- INSTRUCCIONES TIPO LOAD (opcode = "0000011")
+            ------------------------------------------------------------------
+            when "0000011" =>
+                alu_src     <= '1';     -- Calcula dirección: rs1 + inmediato
+                reg_write   <= '1';     -- Guarda la carga en el Banco de Registros
+                mem_write   <= '0';     -- No escribe en memoria
+                result_src  <= '1';     -- Pasa el dato leído de la Memoria al Banco
+                imm_src     <= '0';     -- Usa el inmediato contiguo de Tipo I (bits 31:20)
+                alu_control <= "0000";  -- La ALU hace una SUMA de la dirección base
+
+                -- Decodificación por funct3 según tabla de Loads
+                case funct3 is
+                    when "010"  => null; -- lw (Load Word - Palabra completa)
+                    when "000"  => null; -- lb (Load Byte)
+                    when "001"  => null; -- lh (Load Halfword)
+                    when "100"  => null; -- lbu (Load Byte Unsigned)
+                    when "101"  => null; -- lhu (Load Halfword Unsigned)
+                    when others => null;
+                end case;
+
+            ------------------------------------------------------------------
+            -- INSTRUCCIONES TIPO STORE (opcode = "0100011")
+            ------------------------------------------------------------------
+            when "0100011" =>
+                alu_src     <= '1';     -- Calcula dirección: rs1 + inmediato
+                reg_write   <= '0';     -- No escribe en Banco de Registros
+                mem_write   <= '1';     -- SÍ escribe en Memoria de Datos
+                result_src  <= '0';
+                imm_src     <= '1';     -- Activa el MUX para armar el inmediato Tipo S
+                alu_control <= "0000";  -- La ALU hace una SUMA de la dirección base
+
+                -- Decodificación por funct3 según tabla de Stores
+                case funct3 is
+                    when "010"  => null; -- sw (Store Word - Palabra completa)
+                    when "000"  => null; -- sb (Store Byte)
+                    when "001"  => null; -- sh (Store Halfword)
+                    when others => null;
+                end case;
+
+            ------------------------------------------------------------------
+            -- DEFAULT
+            ------------------------------------------------------------------
+            when others =>
+                alu_control <= "0000";
+                alu_src     <= '0';
+                reg_write   <= '0';
+                mem_write   <= '0';
+                result_src  <= '0';
+                imm_src     <= '0';
+
+        end case;
+    end process;
+
+end architecture Behavioral;

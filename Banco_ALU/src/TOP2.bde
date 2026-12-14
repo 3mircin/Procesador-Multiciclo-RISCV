@@ -1,0 +1,4408 @@
+SCHM0103
+
+HEADER
+{
+ FREEID 2919
+ VARIABLES
+ {
+  #ARCHITECTURE="TOP2"
+  #BLOCKTABLE_FILE="#table.bde"
+  #BLOCKTABLE_INCLUDED="1"
+  #ENTITY="TOP2"
+  #LANGUAGE="VHDL"
+  AUTHOR="JaimeVGA"
+  COMPANY="LosYoguis/tTlinCorp"
+  CREATIONDATE="07/10/2026"
+  PAGECOUNT="2"
+  TITLE="No Title"
+ }
+ SYMBOL "#default" "BancoDeRegistros" "BancoDeRegistros"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1790455661"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,220,280)
+    FREEID 18
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,200,280)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,87,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (110,30,195,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,87,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    TEXT  9, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (110,70,195,94)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 8
+    }
+    TEXT  11, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,110,87,134)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 10
+    }
+    TEXT  13, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,150,50,174)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 12
+    }
+    TEXT  15, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,190,92,214)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 14
+    }
+    TEXT  17, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,230,51,254)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 16
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="a1(4:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (220,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="do1(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="a2(4:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  8, 0, 0
+    {
+     COORD (220,80)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="do2(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  10, 0, 0
+    {
+     COORD (0,120)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="ad(4:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  12, 0, 0
+    {
+     COORD (0,160)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="clk"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  14, 0, 0
+    {
+     COORD (0,200)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="di(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  16, 0, 0
+    {
+     COORD (0,240)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="we"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "mux2to1_32bit" "mux2to1_32bit"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1791390508"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,200,160)
+    FREEID 10
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,180,160)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,99,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (114,30,175,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,99,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    TEXT  9, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,110,52,134)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 8
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="d0(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (200,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="y(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="d1(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  8, 0, 0
+    {
+     COORD (0,120)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="sel"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "sign_extension" "sign_extension"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1791390512"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,300,80)
+    FREEID 6
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,280,80)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,135,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (151,30,275,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="imm12(11:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (300,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="imm_ext(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "alu_32bit" "alu_32bit"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1792723877"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,-20,300,180)
+    FREEID 12
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,280,160)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,90,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (121,30,275,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,90,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    TEXT  11, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,110,158,134)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 10
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="A(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (300,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="ALU_Result(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="B(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  10, 0, 0
+    {
+     COORD (0,120)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="alu_control(3:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "control_decoder_mejorado" "control_decoder_mejorado"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1792514234"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,-20,300,380)
+    FREEID 24
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,280,360)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,118,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (142,30,275,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,118,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    TEXT  9, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (212,70,275,94)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 8
+    }
+    TEXT  11, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,110,131,134)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 10
+    }
+    TEXT  13, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (195,110,275,134)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 12
+    }
+    TEXT  15, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (180,150,275,174)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 14
+    }
+    TEXT  17, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (190,190,275,214)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 16
+    }
+    TEXT  19, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (200,230,275,254)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 18
+    }
+    TEXT  21, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (216,270,275,294)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 20
+    }
+    TEXT  23, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (213,310,275,334)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 22
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="funct3(2:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (300,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="alu_control(3:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="funct7(6:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  8, 0, 0
+    {
+     COORD (300,80)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="alu_src"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  10, 0, 0
+    {
+     COORD (0,120)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="opcode(6:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  12, 0, 0
+    {
+     COORD (300,120)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="reg_write"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (-20,0) )
+     }
+    }
+    PIN  14, 0, 0
+    {
+     COORD (300,160)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="mem_write"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (-20,0) )
+     }
+    }
+    PIN  16, 0, 0
+    {
+     COORD (300,200)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="result_src"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (-20,0) )
+     }
+    }
+    PIN  18, 0, 0
+    {
+     COORD (300,240)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="imm_src"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (-20,0) )
+     }
+    }
+    PIN  20, 0, 0
+    {
+     COORD (300,280)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="branch"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (-20,0) )
+     }
+    }
+    PIN  22, 0, 0
+    {
+     COORD (300,320)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="br_neg"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (-20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "data_memory" "data_memory"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1791426214"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,340,200)
+    FREEID 12
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,320,200)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,146,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (178,30,315,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,50,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    TEXT  9, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,110,120,134)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 8
+    }
+    TEXT  11, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,150,163,174)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 10
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="address(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (340,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="read_data(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="clk"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  8, 0, 0
+    {
+     COORD (0,120)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="mem_write"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  10, 0, 0
+    {
+     COORD (0,160)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="write_data(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "mux2to1_5bit" "mux2to1_5bit"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1792512929"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,180,160)
+    FREEID 10
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,160,160)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,88,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (105,30,155,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,88,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    TEXT  9, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,110,52,134)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 8
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="d0(4:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (180,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="y(4:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="d1(4:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  8, 0, 0
+    {
+     COORD (0,120)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="sel"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "mux2to1_1bit" "mux2to1_1bit"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1792516518"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,160,160)
+    FREEID 10
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,140,160)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,49,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (124,30,135,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,49,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    TEXT  9, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,110,52,134)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 8
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="d0"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (160,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="y"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="d1"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  8, 0, 0
+    {
+     COORD (0,120)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="sel"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "branch_imm_gen" "branch_imm_gen"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1792517266"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,360,120)
+    FREEID 8
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,340,120)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,166,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (189,30,335,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,177,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="instru_11_7(4:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (360,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="imm_b_ext(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="instru_31_25(6:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "pc_adder" "pc_adder"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1792517998"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,340,120)
+    FREEID 8
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,320,120)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,160,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (196,30,315,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,123,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="increment(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (340,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="next_pc(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="pc_in(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "pc_register" "pc_register"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1792518226"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,200,160)
+    FREEID 10
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,180,160)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,50,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (65,30,175,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,70,144,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    TEXT  9, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,110,70,134)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 8
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="clk"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (200,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="pc_out(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (0,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="next_pc(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  8, 0, 0
+    {
+     COORD (0,120)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="reset"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "conca" "conca"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1792520596"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (260,0,340,120)
+    FREEID 9
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (280,0,320,120)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (285,30,428,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (196,30,315,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    TEXT  7, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (285,70,398,94)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 6
+    }
+    PIN  2, 0, 0
+    {
+     COORD (260,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="imm_31_25(6:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (340,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="imm_fin(11:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+    PIN  6, 0, 0
+    {
+     COORD (260,80)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="imm_De(4:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "const_4_gen" "const_4_gen"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1792520865"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,200,80)
+    FREEID 4
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,180,80)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (55,30,175,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 2
+    }
+    PIN  2, 0, 0
+    {
+     COORD (200,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="const_4(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+   }
+  }
+ }
+ SYMBOL "#default" "instruction_memory_2" "instruction_memory_2"
+ {
+  HEADER
+  {
+   VARIABLES
+   {
+    #DESCRIPTION=""
+    #HDL_ENTRIES=
+"library IEEE;\n"+
+"use ieee.std_logic_1164.all;"
+    #LANGUAGE="VHDL"
+    #MODIFIED="1792901239"
+   }
+  }
+  PAGE "" 
+  {
+   PAGEHEADER
+   {
+    RECT (0,0,240,80)
+    FREEID 6
+   }
+   
+   BODY
+   {
+    RECT  1, -1, 0
+    {
+     VARIABLES
+     {
+      #OUTLINE_FILLING="1"
+     }
+     AREA (20,0,220,80)
+    }
+    TEXT  3, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (25,30,115,54)
+     ALIGN 4
+     MARGINS (1,1)
+     PARENT 2
+    }
+    TEXT  5, 0, 0
+    {
+     TEXT "$#NAME"
+     RECT (127,30,215,54)
+     ALIGN 6
+     MARGINS (1,1)
+     PARENT 4
+    }
+    PIN  2, 0, 0
+    {
+     COORD (0,40)
+     VARIABLES
+     {
+      #DIRECTION="IN"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="addr(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (0,0), (20,0) )
+     }
+    }
+    PIN  4, 0, 0
+    {
+     COORD (240,40)
+     VARIABLES
+     {
+      #DIRECTION="OUT"
+      #DOWNTO="1"
+      #LENGTH="20"
+      #MDA_RECORD_TOKEN="OTHER"
+      #NAME="data(31:0)"
+      #NUMBER="0"
+     }
+     LINE  2, 0, 0
+     {
+      POINTS ( (-20,0), (0,0) )
+     }
+    }
+   }
+  }
+ }
+}
+
+PAGE ""
+{
+ PAGEHEADER
+ {
+  PAGESIZE (3400,2200)
+  MARGINS (200,200,200,200)
+  RECT (0,0,100,200)
+ }
+ 
+ BODY
+ {
+  INSTANCE  29, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="BancoDeRegistros"
+    #LIBRARY="#default"
+    #REFERENCE="U1"
+    #SYMBOL="BancoDeRegistros"
+   }
+   COORD (1040,400)
+   VERTEXES ( (16,983), (14,1146), (12,965), (10,959), (8,942), (6,957), (4,1170), (2,953) )
+   PINPROP 4,"#PIN_STATE","0"
+  }
+  TEXT  30, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (1040,364,1079,399)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 29
+  }
+  TEXT  34, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (1040,680,1285,715)
+   MARGINS (1,1)
+   PARENT 29
+  }
+  INSTANCE  47, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="mux2to1_32bit"
+    #LIBRARY="#default"
+    #REFERENCE="U3"
+    #SYMBOL="mux2to1_32bit"
+   }
+   COORD (1880,740)
+   VERTEXES ( (8,1295), (6,1301), (4,1253), (2,1251) )
+   PINPROP 6,"#PIN_STATE","0"
+  }
+  TEXT  48, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (1880,704,1919,739)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 47
+  }
+  TEXT  52, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (1880,900,2071,935)
+   MARGINS (1,1)
+   PARENT 47
+  }
+  INSTANCE  56, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="sign_extension"
+    #LIBRARY="#default"
+    #REFERENCE="U4"
+    #SYMBOL="sign_extension"
+   }
+   COORD (1520,820)
+   VERTEXES ( (4,1302), (2,1814) )
+   PINPROP 2,"#PIN_STATE","0"
+  }
+  TEXT  57, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (1520,784,1559,819)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 56
+  }
+  TEXT  61, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (1520,900,1715,935)
+   MARGINS (1,1)
+   PARENT 56
+  }
+  INSTANCE  206, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="alu_32bit"
+    #LIBRARY="#default"
+    #REFERENCE="U5"
+    #SYMBOL="alu_32bit"
+   }
+   COORD (2160,500)
+   VERTEXES ( (10,2066), (6,1252), (4,1172), (2,1171) )
+   PINPROP 10,"#PIN_STATE","0"
+  }
+  TEXT  207, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (2160,444,2199,479)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 206
+  }
+  TEXT  211, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (2160,680,2280,715)
+   MARGINS (1,1)
+   PARENT 206
+  }
+  NET BUS  340, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="ALU_CONTROL(3:0)"
+   }
+  }
+  TEXT  341, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1646,1110,1871,1139)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 2073
+  }
+  NET BUS  345, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTRU(19:15)"
+   }
+  }
+  TEXT  346, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (908,410,1072,439)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1013
+  }
+  TEXT  351, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (908,450,1072,479)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1016
+  }
+  NET BUS  355, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTRU(24:20)"
+   }
+  }
+  TEXT  357, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (915,490,1066,519)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1019
+  }
+  TEXT  381, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (968,1110,1132,1139)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1020
+  }
+  NET BUS  385, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTRU(14:12)"
+   }
+  }
+  TEXT  386, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (968,1150,1132,1179)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1021
+  }
+  NET BUS  392, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTRU(31:25)"
+   }
+  }
+  NET BUS  393, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTRU(6:0)"
+   }
+  }
+  TEXT  394, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (981,1190,1119,1219)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1024
+  }
+  INSTANCE  451, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="Input"
+    #LIBRARY="#terminals"
+    #REFERENCE="clk"
+    #SYMBOL="Input"
+   }
+   COORD (1040,560)
+   VERTEXES ( (2,966) )
+  }
+  TEXT  452, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (951,543,989,578)
+   ALIGN 6
+   MARGINS (1,1)
+   PARENT 451
+  }
+  NET WIRE  456, 0, 0
+  INSTANCE  580, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="control_decoder_mejorado"
+    #LIBRARY="#default"
+    #REFERENCE="U2"
+    #SYMBOL="control_decoder_mejorado"
+   }
+   COORD (1160,1100)
+   VERTEXES ( (22,1572), (20,1519), (18,1389), (16,1150), (14,1102), (12,982), (10,964), (8,1294), (6,962), (4,2064), (2,960) )
+   PINPROP 4,"#PIN_STATE","0"
+  }
+  TEXT  581, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (1160,1044,1199,1079)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 580
+  }
+  TEXT  585, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (1160,1480,1509,1515)
+   MARGINS (1,1)
+   PARENT 580
+  }
+  INSTANCE  589, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="data_memory"
+    #LIBRARY="#default"
+    #REFERENCE="U6"
+    #SYMBOL="data_memory"
+   }
+   COORD (2680,500)
+   VERTEXES ( (10,1104), (8,1103), (6,1101), (4,1148), (2,1097) )
+   PINPROP 4,"#PIN_STATE","0"
+  }
+  TEXT  590, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (2680,464,2719,499)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 589
+  }
+  TEXT  594, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (2680,700,2859,735)
+   MARGINS (1,1)
+   PARENT 589
+  }
+  INSTANCE  608, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="Input"
+    #LIBRARY="#terminals"
+    #REFERENCE="clk"
+    #SYMBOL="Input"
+   }
+   COORD (2560,580)
+   VERTEXES ( (2,1100) )
+  }
+  TEXT  609, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (2471,563,2509,598)
+   ALIGN 6
+   MARGINS (1,1)
+   PARENT 608
+  }
+  NET WIRE  613, 0, 0
+  INSTANCE  636, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="mux2to1_32bit"
+    #LIBRARY="#default"
+    #REFERENCE="U7"
+    #SYMBOL="mux2to1_32bit"
+   }
+   COORD (2480,180)
+   ORIENTATION 2
+   VERTEXES ( (8,1151), (6,1149), (4,1147), (2,1145) )
+   PINPROP 2,"#PIN_STATE","0"
+  }
+  TEXT  637, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (2441,144,2480,179)
+   ALIGN 10
+   MARGINS (1,1)
+   PARENT 636
+   ORIENTATION 2
+  }
+  TEXT  641, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (2289,340,2480,375)
+   ALIGN 2
+   MARGINS (1,1)
+   PARENT 636
+   ORIENTATION 2
+  }
+  NET BUS  700, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTRU(11:7)"
+   }
+  }
+  TEXT  731, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1588,410,1692,439)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1178
+  }
+  TEXT  737, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1482,576,1586,605)
+   ALIGN 4
+   MARGINS (1,1)
+   PARENT 988
+  }
+  TEXT  745, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1842,791,2011,820)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1304
+  }
+  NET WIRE  749, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="alu_src"
+   }
+  }
+  TEXT  750, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1890,898,1970,927)
+   ALIGN 4
+   MARGINS (1,1)
+   PARENT 1299
+  }
+  NET WIRE  754, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="reg_write"
+   }
+  }
+  TEXT  755, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1550,1190,1650,1219)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1059
+  }
+  NET WIRE  759, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="mem_write"
+   }
+  }
+  TEXT  760, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1851,1230,1969,1259)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1113
+  }
+  NET WIRE  764, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="resultado_src"
+   }
+  }
+  TEXT  765, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (2187,1270,2334,1299)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1166
+  }
+  TEXT  771, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (2445,510,2636,539)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1182
+  }
+  TEXT  777, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (3032,386,3213,415)
+   ALIGN 4
+   MARGINS (1,1)
+   PARENT 1163
+  }
+  TEXT  783, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1434,190,1673,219)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1159
+  }
+  NET BUS  815, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="ALU_Result(31:0)"
+   }
+  }
+  NET BUS  816, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="Read_data(31:0)"
+   }
+  }
+  NET BUS  817, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="Resultado_Final(31:0)"
+   }
+  }
+  NET BUS  818, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="do1(31:0)"
+   }
+  }
+  NET BUS  819, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="do2(31:0)"
+   }
+  }
+  NET BUS  820, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="Inmediato(31:0)"
+   }
+  }
+  NET BUS  894, 0, 0
+  INSTANCE  933, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="mux2to1_5bit"
+    #LIBRARY="#default"
+    #REFERENCE="U8"
+    #SYMBOL="mux2to1_5bit"
+   }
+   COORD (1140,840)
+   VERTEXES ( (8,1390), (6,1388), (4,1451), (2,1387) )
+   PINPROP 4,"#PIN_STATE","0"
+  }
+  TEXT  934, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (1140,804,1179,839)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 933
+  }
+  TEXT  938, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (1140,1000,1315,1035)
+   MARGINS (1,1)
+   PARENT 933
+  }
+  VTX  942, 0, 0
+  {
+   COORD (1260,480)
+  }
+  VTX  943, 0, 0
+  {
+   COORD (1480,700)
+  }
+  VTX  953, 0, 0
+  {
+   COORD (1040,440)
+  }
+  VTX  954, 0, 0
+  {
+   COORD (940,480)
+  }
+  VTX  955, 0, 0
+  {
+   COORD (940,780)
+  }
+  VTX  957, 0, 0
+  {
+   COORD (1040,480)
+  }
+  VTX  958, 0, 0
+  {
+   COORD (940,520)
+  }
+  VTX  959, 0, 0
+  {
+   COORD (1040,520)
+  }
+  VTX  960, 0, 0
+  {
+   COORD (1160,1140)
+  }
+  VTX  961, 0, 0
+  {
+   COORD (940,1140)
+  }
+  VTX  962, 0, 0
+  {
+   COORD (1160,1180)
+  }
+  VTX  963, 0, 0
+  {
+   COORD (940,1180)
+  }
+  VTX  964, 0, 0
+  {
+   COORD (1160,1220)
+  }
+  VTX  965, 0, 0
+  {
+   COORD (1040,560)
+  }
+  VTX  966, 0, 0
+  {
+   COORD (1040,560)
+  }
+  VTX  973, 0, 0
+  {
+   COORD (2500,540)
+  }
+  VTX  982, 0, 0
+  {
+   COORD (1460,1220)
+  }
+  VTX  983, 0, 0
+  {
+   COORD (1040,640)
+  }
+  VTX  986, 0, 0
+  {
+   COORD (1480,480)
+  }
+  BUS  987, 0, 0
+  {
+   NET 819
+   VTX 942, 986
+  }
+  BUS  988, 0, 0
+  {
+   NET 819
+   VTX 986, 943
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1012, 0, 0
+  {
+   COORD (940,440)
+  }
+  BUS  1013, 0, 0
+  {
+   NET 345
+   VTX 953, 1012
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  1014, 0, 0
+  {
+   NET 345
+   VTX 1012, 954
+  }
+  BUS  1016, 0, 0
+  {
+   NET 355
+   VTX 957, 954
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  1017, 0, 0
+  {
+   NET 345
+   VTX 954, 958
+  }
+  BUS  1019, 0, 0
+  {
+   NET 700
+   VTX 959, 958
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  1020, 0, 0
+  {
+   NET 385
+   VTX 960, 961
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  1021, 0, 0
+  {
+   NET 392
+   VTX 962, 963
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  1022, 0, 0
+  {
+   NET 345
+   VTX 963, 961
+  }
+  VTX  1023, 0, 0
+  {
+   COORD (940,1220)
+  }
+  BUS  1024, 0, 0
+  {
+   NET 393
+   VTX 964, 1023
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  1025, 0, 0
+  {
+   NET 393
+   VTX 1023, 963
+  }
+  WIRE  1026, 0, 0
+  {
+   NET 456
+   VTX 965, 966
+  }
+  VTX  1058, 0, 0
+  {
+   COORD (1740,1220)
+  }
+  WIRE  1059, 0, 0
+  {
+   NET 754
+   VTX 982, 1058
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1060, 0, 0
+  {
+   COORD (1740,1500)
+  }
+  WIRE  1061, 0, 0
+  {
+   NET 754
+   VTX 1058, 1060
+  }
+  VTX  1062, 0, 0
+  {
+   COORD (820,1500)
+  }
+  WIRE  1063, 0, 0
+  {
+   NET 754
+   VTX 1060, 1062
+  }
+  VTX  1064, 0, 0
+  {
+   COORD (820,640)
+  }
+  WIRE  1065, 0, 0
+  {
+   NET 754
+   VTX 1062, 1064
+  }
+  WIRE  1066, 0, 0
+  {
+   NET 754
+   VTX 1064, 983
+  }
+  NET WIRE  1081, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="Imm_SRC"
+   }
+  }
+  TEXT  1082, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1525,1310,1636,1339)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1394
+  }
+  VTX  1097, 0, 0
+  {
+   COORD (2680,540)
+  }
+  VTX  1100, 0, 0
+  {
+   COORD (2560,580)
+  }
+  VTX  1101, 0, 0
+  {
+   COORD (2680,580)
+  }
+  VTX  1102, 0, 0
+  {
+   COORD (1460,1260)
+  }
+  VTX  1103, 0, 0
+  {
+   COORD (2680,620)
+  }
+  VTX  1104, 0, 0
+  {
+   COORD (2680,660)
+  }
+  BUS  1105, 0, 0
+  {
+   NET 815
+   VTX 973, 1097
+   BUSTAPS ( 1543 )
+  }
+  WIRE  1111, 0, 0
+  {
+   NET 613
+   VTX 1100, 1101
+  }
+  VTX  1112, 0, 0
+  {
+   COORD (2360,1260)
+  }
+  WIRE  1113, 0, 0
+  {
+   NET 759
+   VTX 1102, 1112
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1114, 0, 0
+  {
+   COORD (2360,620)
+  }
+  WIRE  1115, 0, 0
+  {
+   NET 759
+   VTX 1112, 1114
+  }
+  WIRE  1116, 0, 0
+  {
+   NET 759
+   VTX 1114, 1103
+  }
+  VTX  1117, 0, 0
+  {
+   COORD (2540,700)
+  }
+  BUS  1118, 0, 0
+  {
+   NET 819
+   VTX 943, 1117
+  }
+  VTX  1119, 0, 0
+  {
+   COORD (2540,660)
+  }
+  BUS  1120, 0, 0
+  {
+   NET 819
+   VTX 1117, 1119
+  }
+  BUS  1121, 0, 0
+  {
+   NET 819
+   VTX 1119, 1104
+  }
+  VTX  1145, 0, 0
+  {
+   COORD (2480,220)
+  }
+  VTX  1146, 0, 0
+  {
+   COORD (1040,600)
+  }
+  VTX  1147, 0, 0
+  {
+   COORD (2280,220)
+  }
+  VTX  1148, 0, 0
+  {
+   COORD (3020,540)
+  }
+  VTX  1149, 0, 0
+  {
+   COORD (2480,260)
+  }
+  VTX  1150, 0, 0
+  {
+   COORD (1460,1300)
+  }
+  VTX  1151, 0, 0
+  {
+   COORD (2480,300)
+  }
+  VTX  1152, 0, 0
+  {
+   COORD (2500,220)
+  }
+  BUS  1153, 0, 0
+  {
+   NET 815
+   VTX 973, 1152
+  }
+  BUS  1154, 0, 0
+  {
+   NET 815
+   VTX 1152, 1145
+  }
+  VTX  1155, 0, 0
+  {
+   COORD (840,600)
+  }
+  BUS  1156, 0, 0
+  {
+   NET 817
+   VTX 1146, 1155
+  }
+  VTX  1157, 0, 0
+  {
+   COORD (840,220)
+  }
+  BUS  1158, 0, 0
+  {
+   NET 817
+   VTX 1155, 1157
+  }
+  BUS  1159, 0, 0
+  {
+   NET 817
+   VTX 1157, 1147
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1160, 0, 0
+  {
+   COORD (3030,540)
+  }
+  BUS  1161, 0, 0
+  {
+   NET 816
+   VTX 1148, 1160
+  }
+  VTX  1162, 0, 0
+  {
+   COORD (3030,260)
+  }
+  BUS  1163, 0, 0
+  {
+   NET 816
+   VTX 1160, 1162
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  1164, 0, 0
+  {
+   NET 816
+   VTX 1162, 1149
+  }
+  VTX  1165, 0, 0
+  {
+   COORD (3060,1300)
+  }
+  WIRE  1166, 0, 0
+  {
+   NET 764
+   VTX 1150, 1165
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1167, 0, 0
+  {
+   COORD (3060,300)
+  }
+  WIRE  1168, 0, 0
+  {
+   NET 764
+   VTX 1165, 1167
+  }
+  WIRE  1169, 0, 0
+  {
+   NET 764
+   VTX 1167, 1151
+  }
+  VTX  1170, 0, 0
+  {
+   COORD (1260,440)
+  }
+  VTX  1171, 0, 0
+  {
+   COORD (2160,540)
+  }
+  VTX  1172, 0, 0
+  {
+   COORD (2460,540)
+  }
+  VTX  1177, 0, 0
+  {
+   COORD (2020,440)
+  }
+  BUS  1178, 0, 0
+  {
+   NET 818
+   VTX 1170, 1177
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1179, 0, 0
+  {
+   COORD (2020,540)
+  }
+  BUS  1180, 0, 0
+  {
+   NET 818
+   VTX 1177, 1179
+  }
+  BUS  1181, 0, 0
+  {
+   NET 818
+   VTX 1179, 1171
+  }
+  BUS  1182, 0, 0
+  {
+   NET 815
+   VTX 973, 1172
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1251, 0, 0
+  {
+   COORD (1880,780)
+  }
+  VTX  1252, 0, 0
+  {
+   COORD (2160,580)
+  }
+  VTX  1253, 0, 0
+  {
+   COORD (2080,780)
+  }
+  VTX  1258, 0, 0
+  {
+   COORD (1480,780)
+  }
+  BUS  1259, 0, 0
+  {
+   NET 819
+   VTX 943, 1258
+  }
+  BUS  1260, 0, 0
+  {
+   NET 819
+   VTX 1258, 1251
+  }
+  VTX  1261, 0, 0
+  {
+   COORD (2100,580)
+  }
+  BUS  1262, 0, 0
+  {
+   NET 894
+   VTX 1252, 1261
+  }
+  VTX  1263, 0, 0
+  {
+   COORD (2100,780)
+  }
+  BUS  1264, 0, 0
+  {
+   NET 894
+   VTX 1261, 1263
+  }
+  BUS  1265, 0, 0
+  {
+   NET 894
+   VTX 1263, 1253
+  }
+  VTX  1294, 0, 0
+  {
+   COORD (1460,1180)
+  }
+  VTX  1295, 0, 0
+  {
+   COORD (1880,860)
+  }
+  VTX  1296, 0, 0
+  {
+   COORD (1860,1180)
+  }
+  WIRE  1297, 0, 0
+  {
+   NET 749
+   VTX 1294, 1296
+  }
+  VTX  1298, 0, 0
+  {
+   COORD (1860,860)
+  }
+  WIRE  1299, 0, 0
+  {
+   NET 749
+   VTX 1296, 1298
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  WIRE  1300, 0, 0
+  {
+   NET 749
+   VTX 1298, 1295
+  }
+  VTX  1301, 0, 0
+  {
+   COORD (1880,820)
+  }
+  VTX  1302, 0, 0
+  {
+   COORD (1820,860)
+  }
+  VTX  1303, 0, 0
+  {
+   COORD (1840,820)
+  }
+  BUS  1304, 0, 0
+  {
+   NET 820
+   VTX 1301, 1303
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1305, 0, 0
+  {
+   COORD (1840,860)
+  }
+  BUS  1306, 0, 0
+  {
+   NET 820
+   VTX 1303, 1305
+  }
+  BUS  1307, 0, 0
+  {
+   NET 820
+   VTX 1305, 1302
+  }
+  VTX  1353, 0, 0
+  {
+   COORD (940,880)
+  }
+  BUS  1355, 0, 0
+  {
+   NET 345
+   VTX 1353, 955
+  }
+  VTX  1359, 0, 0
+  {
+   COORD (940,920)
+  }
+  BUS  1360, 0, 0
+  {
+   NET 345
+   VTX 961, 1359
+  }
+  BUS  1361, 0, 0
+  {
+   NET 345
+   VTX 1359, 1353
+  }
+  TEXT  1364, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (958,851,1122,880)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1391
+  }
+  TEXT  1368, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (945,891,1096,920)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1392
+  }
+  VTX  1387, 0, 0
+  {
+   COORD (1140,880)
+  }
+  VTX  1388, 0, 0
+  {
+   COORD (1140,920)
+  }
+  VTX  1389, 0, 0
+  {
+   COORD (1460,1340)
+  }
+  VTX  1390, 0, 0
+  {
+   COORD (1140,960)
+  }
+  BUS  1391, 0, 0
+  {
+   NET 355
+   VTX 1353, 1387
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  1392, 0, 0
+  {
+   NET 700
+   VTX 1359, 1388
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1393, 0, 0
+  {
+   COORD (1700,1340)
+  }
+  WIRE  1394, 0, 0
+  {
+   NET 1081
+   VTX 1389, 1393
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1395, 0, 0
+  {
+   COORD (1700,1600)
+  }
+  WIRE  1396, 0, 0
+  {
+   NET 1081
+   VTX 1393, 1395
+  }
+  VTX  1397, 0, 0
+  {
+   COORD (1060,1600)
+  }
+  WIRE  1398, 0, 0
+  {
+   NET 1081
+   VTX 1395, 1397
+  }
+  VTX  1399, 0, 0
+  {
+   COORD (1060,960)
+  }
+  WIRE  1400, 0, 0
+  {
+   NET 1081
+   VTX 1397, 1399
+  }
+  WIRE  1401, 0, 0
+  {
+   NET 1081
+   VTX 1399, 1390
+  }
+  VTX  1407, 0, 0
+  {
+   COORD (940,740)
+  }
+  BUS  1409, 0, 0
+  {
+   NET 345
+   VTX 958, 1407
+  }
+  BUS  1410, 0, 0
+  {
+   NET 345
+   VTX 1407, 955
+  }
+  TEXT  1415, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1066,751,1230,780)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1806
+  }
+  VTX  1451, 0, 0
+  {
+   COORD (1320,880)
+  }
+  NET BUS  1485, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="INSTRU(31:0)"
+   }
+  }
+  TEXT  1486, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (738,750,889,779)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1651
+  }
+  INSTANCE  1518, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="and2"
+    #LIBRARY="#builtin"
+    #REFERENCE="U10"
+    #SYMBOL="and2"
+   }
+   COORD (900,1900)
+   ORIENTATION 4
+   VERTEXES ( (6,1531), (4,1655), (2,1578) )
+  }
+  VTX  1519, 0, 0
+  {
+   COORD (1460,1380)
+  }
+  NET WIRE  1521, 0, 0
+  VTX  1522, 0, 0
+  {
+   COORD (1680,1380)
+  }
+  WIRE  1523, 0, 0
+  {
+   NET 1521
+   VTX 1519, 1522
+  }
+  VTX  1524, 0, 0
+  {
+   COORD (1680,1880)
+  }
+  WIRE  1525, 0, 0
+  {
+   NET 1521
+   VTX 1522, 1524
+  }
+  VTX  1531, 0, 0
+  {
+   COORD (900,1880)
+  }
+  WIRE  1532, 0, 0
+  {
+   NET 1521
+   VTX 1524, 1531
+  }
+  INSTANCE  1533, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="mux2to1_1bit"
+    #LIBRARY="#default"
+    #REFERENCE="U11"
+    #SYMBOL="mux2to1_1bit"
+   }
+   COORD (1280,1820)
+   ORIENTATION 4
+   VERTEXES ( (8,1571), (6,1568), (4,1577), (2,1542) )
+   PINPROP 4,"#PIN_STATE","0"
+  }
+  TEXT  1534, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (1225,1821,1280,1856)
+   ALIGN 2
+   MARGINS (1,1)
+   PARENT 1533
+   ORIENTATION 4
+  }
+  TEXT  1538, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (1105,1625,1280,1660)
+   ALIGN 10
+   MARGINS (1,1)
+   PARENT 1533
+   ORIENTATION 4
+  }
+  VTX  1542, 0, 0
+  {
+   COORD (1280,1780)
+  }
+  VTX  1543, 0, 0
+  {
+   COORD (2580,540)
+  }
+  VTX  1545, 0, 0
+  {
+   COORD (2320,1780)
+  }
+  VTX  1547, 0, 0
+  {
+   COORD (2320,1720)
+  }
+  WIRE  1548, 0, 0
+  {
+   NET 1552
+   VTX 1545, 1547
+  }
+  VTX  1549, 0, 0
+  {
+   COORD (2580,1720)
+  }
+  WIRE  1550, 0, 0
+  {
+   NET 1552
+   VTX 1547, 1549
+  }
+  WIRE  1551, 0, 0
+  {
+   NET 1552
+   VTX 1549, 1543
+  }
+  NET WIRE  1552, 0, 0
+  {
+   VARIABLES
+   {
+    #NAME="ALU_Result(0)"
+   }
+  }
+  TEXT  1553, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (1721,1750,1879,1779)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1562
+  }
+  INSTANCE  1558, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="inv"
+    #LIBRARY="#builtin"
+    #REFERENCE="U12"
+    #SYMBOL="inv"
+   }
+   COORD (1480,1760)
+   ORIENTATION 4
+   VERTEXES ( (4,1567), (2,1559) )
+  }
+  VTX  1559, 0, 0
+  {
+   COORD (1480,1740)
+  }
+  VTX  1560, 0, 0
+  {
+   COORD (1520,1780)
+  }
+  WIRE  1561, 0, 0
+  {
+   NET 1552
+   VTX 1542, 1560
+  }
+  WIRE  1562, 0, 0
+  {
+   NET 1552
+   VTX 1560, 1545
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1564, 0, 0
+  {
+   COORD (1520,1740)
+  }
+  WIRE  1565, 0, 0
+  {
+   NET 1552
+   VTX 1559, 1564
+  }
+  WIRE  1566, 0, 0
+  {
+   NET 1552
+   VTX 1564, 1560
+  }
+  VTX  1567, 0, 0
+  {
+   COORD (1360,1740)
+  }
+  VTX  1568, 0, 0
+  {
+   COORD (1280,1740)
+  }
+  NET WIRE  1569, 0, 0
+  WIRE  1570, 0, 0
+  {
+   NET 1569
+   VTX 1567, 1568
+  }
+  VTX  1571, 0, 0
+  {
+   COORD (1280,1700)
+  }
+  VTX  1572, 0, 0
+  {
+   COORD (1460,1420)
+  }
+  NET WIRE  1573, 0, 0
+  VTX  1574, 0, 0
+  {
+   COORD (1460,1700)
+  }
+  WIRE  1575, 0, 0
+  {
+   NET 1573
+   VTX 1571, 1574
+  }
+  WIRE  1576, 0, 0
+  {
+   NET 1573
+   VTX 1574, 1572
+  }
+  VTX  1577, 0, 0
+  {
+   COORD (1120,1780)
+  }
+  VTX  1578, 0, 0
+  {
+   COORD (900,1840)
+  }
+  NET WIRE  1579, 0, 0
+  VTX  1580, 0, 0
+  {
+   COORD (900,1780)
+  }
+  WIRE  1581, 0, 0
+  {
+   NET 1579
+   VTX 1577, 1580
+  }
+  WIRE  1582, 0, 0
+  {
+   NET 1579
+   VTX 1580, 1578
+  }
+  INSTANCE  1583, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="branch_imm_gen"
+    #LIBRARY="#default"
+    #REFERENCE="U13"
+    #SYMBOL="branch_imm_gen"
+   }
+   COORD (840,1660)
+   ORIENTATION 4
+   VERTEXES ( (6,1627), (4,1942), (2,1626) )
+   PINPROP 4,"#PIN_STATE","0"
+  }
+  TEXT  1584, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (785,1661,840,1696)
+   ALIGN 2
+   MARGINS (1,1)
+   PARENT 1583
+   ORIENTATION 4
+  }
+  TEXT  1588, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (612,1505,840,1540)
+   ALIGN 10
+   MARGINS (1,1)
+   PARENT 1583
+   ORIENTATION 4
+  }
+  VTX  1599, 0, 0
+  {
+   COORD (940,1580)
+  }
+  BUS  1600, 0, 0
+  {
+   NET 393
+   VTX 1023, 1599
+  }
+  VTX  1626, 0, 0
+  {
+   COORD (840,1620)
+  }
+  VTX  1627, 0, 0
+  {
+   COORD (840,1580)
+  }
+  VTX  1628, 0, 0
+  {
+   COORD (940,1620)
+  }
+  BUS  1629, 0, 0
+  {
+   NET 700
+   VTX 1599, 1628
+  }
+  BUS  1630, 0, 0
+  {
+   NET 700
+   VTX 1628, 1626
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  BUS  1631, 0, 0
+  {
+   NET 392
+   VTX 1599, 1627
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  TEXT  1632, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (808,1550,972,1579)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1631
+  }
+  TEXT  1636, 0, 0
+  {
+   TEXT "$#NAME"
+   RECT (815,1590,966,1619)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1630
+  }
+  INSTANCE  1640, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="mux2to1_32bit"
+    #LIBRARY="#default"
+    #REFERENCE="U14"
+    #SYMBOL="mux2to1_32bit"
+   }
+   COORD (280,1500)
+   ORIENTATION 8
+   VERTEXES ( (8,1656), (6,1943), (4,1744), (2,1948) )
+   PINPROP 6,"#PIN_STATE","0"
+  }
+  TEXT  1641, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (244,1445,279,1500)
+   ALIGN 10
+   MARGINS (1,1)
+   PARENT 1640
+   ORIENTATION 8
+  }
+  TEXT  1645, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (440,1309,475,1500)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 1640
+   ORIENTATION 8
+  }
+  VTX  1649, 0, 0
+  {
+   COORD (680,380)
+  }
+  VTX  1650, 0, 0
+  {
+   COORD (700,780)
+  }
+  BUS  1651, 0, 0
+  {
+   NET 1485
+   VTX 955, 1650
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1652, 0, 0
+  {
+   COORD (700,380)
+  }
+  BUS  1653, 0, 0
+  {
+   NET 1485
+   VTX 1650, 1652
+  }
+  BUS  1654, 0, 0
+  {
+   NET 1485
+   VTX 1652, 1649
+  }
+  VTX  1655, 0, 0
+  {
+   COORD (740,1860)
+  }
+  VTX  1656, 0, 0
+  {
+   COORD (400,1500)
+  }
+  NET WIRE  1657, 0, 0
+  VTX  1658, 0, 0
+  {
+   COORD (400,1860)
+  }
+  WIRE  1659, 0, 0
+  {
+   NET 1657
+   VTX 1655, 1658
+  }
+  WIRE  1660, 0, 0
+  {
+   NET 1657
+   VTX 1658, 1656
+  }
+  NET BUS  1667, 0, 0
+  INSTANCE  1671, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="pc_adder"
+    #LIBRARY="#default"
+    #REFERENCE="U15"
+    #SYMBOL="pc_adder"
+   }
+   COORD (280,1260)
+   ORIENTATION 8
+   VERTEXES ( (6,1746), (2,1745), (4,1757) )
+   PINPROP 4,"#PIN_STATE","0"
+  }
+  TEXT  1672, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (244,1205,279,1260)
+   ALIGN 10
+   MARGINS (1,1)
+   PARENT 1671
+   ORIENTATION 8
+  }
+  TEXT  1676, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (400,1137,435,1260)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 1671
+   ORIENTATION 8
+  }
+  VTX  1680, 0, 0
+  {
+   COORD (440,380)
+  }
+  NET BUS  1686, 0, 0
+  VTX  1693, 0, 0
+  {
+   COORD (400,380)
+  }
+  BUS  1695, 0, 0
+  {
+   NET 1707
+   VTX 1680, 1693
+  }
+  NET BUS  1707, 0, 0
+  INSTANCE  1712, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="pc_register"
+    #LIBRARY="#default"
+    #REFERENCE="U16"
+    #SYMBOL="pc_register"
+   }
+   COORD (80,720)
+   ORIENTATION 8
+   VERTEXES ( (2,1732), (4,1721), (6,1758), (8,2405) )
+   PINPROP 8,"#PIN_STATE","0"
+  }
+  TEXT  1713, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (44,665,79,720)
+   ALIGN 10
+   MARGINS (1,1)
+   PARENT 1712
+   ORIENTATION 8
+  }
+  TEXT  1717, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (240,573,275,720)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 1712
+   ORIENTATION 8
+  }
+  VTX  1721, 0, 0
+  {
+   COORD (120,520)
+  }
+  VTX  1722, 0, 0
+  {
+   COORD (120,380)
+  }
+  BUS  1723, 0, 0
+  {
+   NET 1707
+   VTX 1721, 1722
+  }
+  BUS  1725, 0, 0
+  {
+   NET 1707
+   VTX 1693, 1722
+  }
+  INSTANCE  1726, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="Input"
+    #LIBRARY="#terminals"
+    #REFERENCE="clk"
+    #SYMBOL="Input"
+   }
+   COORD (120,740)
+   ORIENTATION 8
+   VERTEXES ( (2,1731) )
+  }
+  TEXT  1727, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (103,791,138,829)
+   ALIGN 1
+   MARGINS (1,1)
+   PARENT 1726
+   ORIENTATION 8
+  }
+  VTX  1731, 0, 0
+  {
+   COORD (120,740)
+  }
+  VTX  1732, 0, 0
+  {
+   COORD (120,720)
+  }
+  NET WIRE  1733, 0, 0
+  WIRE  1734, 0, 0
+  {
+   NET 1733
+   VTX 1731, 1732
+  }
+  INSTANCE  1735, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="Input"
+    #LIBRARY="#terminals"
+    #REFERENCE="reset_pc"
+    #SYMBOL="Input"
+   }
+   COORD (300,720)
+   ORIENTATION 7
+   VERTEXES ( (2,2406) )
+  }
+  TEXT  1736, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (283,555,318,669)
+   ALIGN 9
+   MARGINS (1,1)
+   PARENT 1735
+   ORIENTATION 7
+  }
+  NET WIRE  1742, 0, 0
+  VTX  1744, 0, 0
+  {
+   COORD (320,1300)
+  }
+  VTX  1745, 0, 0
+  {
+   COORD (320,1260)
+  }
+  VTX  1746, 0, 0
+  {
+   COORD (360,1260)
+  }
+  BUS  1747, 0, 0
+  {
+   NET 1686
+   VTX 1744, 1745
+  }
+  VTX  1748, 0, 0
+  {
+   COORD (400,820)
+  }
+  BUS  1749, 0, 0
+  {
+   NET 1707
+   VTX 1693, 1748
+  }
+  VTX  1750, 0, 0
+  {
+   COORD (540,820)
+  }
+  BUS  1751, 0, 0
+  {
+   NET 1707
+   VTX 1748, 1750
+  }
+  VTX  1752, 0, 0
+  {
+   COORD (540,1280)
+  }
+  BUS  1753, 0, 0
+  {
+   NET 1707
+   VTX 1750, 1752
+  }
+  VTX  1754, 0, 0
+  {
+   COORD (360,1280)
+  }
+  BUS  1755, 0, 0
+  {
+   NET 1707
+   VTX 1752, 1754
+  }
+  BUS  1756, 0, 0
+  {
+   NET 1707
+   VTX 1754, 1746
+  }
+  VTX  1757, 0, 0
+  {
+   COORD (320,920)
+  }
+  VTX  1758, 0, 0
+  {
+   COORD (160,720)
+  }
+  NET BUS  1759, 0, 0
+  VTX  1760, 0, 0
+  {
+   COORD (320,860)
+  }
+  BUS  1761, 0, 0
+  {
+   NET 1759
+   VTX 1757, 1760
+  }
+  VTX  1762, 0, 0
+  {
+   COORD (160,860)
+  }
+  BUS  1763, 0, 0
+  {
+   NET 1759
+   VTX 1760, 1762
+  }
+  BUS  1764, 0, 0
+  {
+   NET 1759
+   VTX 1762, 1758
+  }
+  INSTANCE  1793, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="conca"
+    #LIBRARY="#default"
+    #REFERENCE="U17"
+    #SYMBOL="conca"
+   }
+   COORD (1120,800)
+   VERTEXES ( (6,1810), (4,1813), (2,1804) )
+   PINPROP 4,"#PIN_STATE","0"
+  }
+  TEXT  1794, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (1380,764,1435,799)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 1793
+  }
+  TEXT  1798, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (1380,920,1460,955)
+   MARGINS (1,1)
+   PARENT 1793
+  }
+  NET BUS  1802, 0, 0
+  VTX  1804, 0, 0
+  {
+   COORD (1380,840)
+  }
+  VTX  1805, 0, 0
+  {
+   COORD (1360,740)
+  }
+  BUS  1806, 0, 0
+  {
+   NET 392
+   VTX 1407, 1805
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  VTX  1807, 0, 0
+  {
+   COORD (1360,840)
+  }
+  BUS  1808, 0, 0
+  {
+   NET 392
+   VTX 1805, 1807
+  }
+  BUS  1809, 0, 0
+  {
+   NET 392
+   VTX 1807, 1804
+  }
+  VTX  1810, 0, 0
+  {
+   COORD (1380,880)
+  }
+  BUS  1812, 0, 0
+  {
+   NET 1802
+   VTX 1451, 1810
+  }
+  VTX  1813, 0, 0
+  {
+   COORD (1460,840)
+  }
+  VTX  1814, 0, 0
+  {
+   COORD (1520,860)
+  }
+  NET BUS  1815, 0, 0
+  VTX  1816, 0, 0
+  {
+   COORD (1500,840)
+  }
+  BUS  1817, 0, 0
+  {
+   NET 1815
+   VTX 1813, 1816
+  }
+  VTX  1818, 0, 0
+  {
+   COORD (1500,860)
+  }
+  BUS  1819, 0, 0
+  {
+   NET 1815
+   VTX 1816, 1818
+  }
+  BUS  1820, 0, 0
+  {
+   NET 1815
+   VTX 1818, 1814
+  }
+  INSTANCE  1821, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="const_4_gen"
+    #LIBRARY="#default"
+    #REFERENCE="U18"
+    #SYMBOL="const_4_gen"
+   }
+   COORD (240,1900)
+   ORIENTATION 8
+   VERTEXES ( (2,1947) )
+   PINPROP 2,"#PIN_STATE","0"
+  }
+  TEXT  1822, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (204,1845,239,1900)
+   ALIGN 10
+   MARGINS (1,1)
+   PARENT 1821
+   ORIENTATION 8
+  }
+  TEXT  1826, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (320,1732,355,1900)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 1821
+   ORIENTATION 8
+  }
+  NET BUS  1832, 0, 0
+  VTX  1942, 0, 0
+  {
+   COORD (480,1620)
+  }
+  VTX  1943, 0, 0
+  {
+   COORD (360,1500)
+  }
+  VTX  1944, 0, 0
+  {
+   COORD (360,1620)
+  }
+  BUS  1945, 0, 0
+  {
+   NET 1667
+   VTX 1942, 1944
+  }
+  BUS  1946, 0, 0
+  {
+   NET 1667
+   VTX 1944, 1943
+  }
+  VTX  1947, 0, 0
+  {
+   COORD (280,1700)
+  }
+  VTX  1948, 0, 0
+  {
+   COORD (320,1500)
+  }
+  VTX  1949, 0, 0
+  {
+   COORD (280,1660)
+  }
+  BUS  1950, 0, 0
+  {
+   NET 1832
+   VTX 1947, 1949
+  }
+  VTX  1951, 0, 0
+  {
+   COORD (320,1660)
+  }
+  BUS  1952, 0, 0
+  {
+   NET 1832
+   VTX 1949, 1951
+  }
+  BUS  1953, 0, 0
+  {
+   NET 1832
+   VTX 1951, 1948
+  }
+  VTX  2064, 0, 0
+  {
+   COORD (1460,1140)
+  }
+  VTX  2066, 0, 0
+  {
+   COORD (2160,620)
+  }
+  VTX  2068, 0, 0
+  {
+   COORD (2120,620)
+  }
+  BUS  2069, 0, 0
+  {
+   NET 340
+   VTX 2066, 2068
+  }
+  VTX  2070, 0, 0
+  {
+   COORD (2120,1140)
+  }
+  BUS  2071, 0, 0
+  {
+   NET 340
+   VTX 2068, 2070
+  }
+  BUS  2073, 0, 0
+  {
+   NET 340
+   VTX 2064, 2070
+   VARIABLES
+   {
+    #NAMED="1"
+   }
+  }
+  INSTANCE  2298, 0, 0
+  {
+   VARIABLES
+   {
+    #COMPONENT="instruction_memory_2"
+    #LIBRARY="#default"
+    #REFERENCE="U9"
+    #SYMBOL="instruction_memory_2"
+   }
+   COORD (440,340)
+   VERTEXES ( (4,1649), (2,1680) )
+  }
+  TEXT  2299, 0, 0
+  {
+   TEXT "$#REFERENCE"
+   RECT (440,304,479,339)
+   ALIGN 8
+   MARGINS (1,1)
+   PARENT 2298
+  }
+  TEXT  2303, 0, 0
+  {
+   TEXT "$#COMPONENT"
+   RECT (440,420,729,455)
+   MARGINS (1,1)
+   PARENT 2298
+  }
+  VTX  2405, 0, 0
+  {
+   COORD (200,720)
+  }
+  VTX  2406, 0, 0
+  {
+   COORD (300,720)
+  }
+  VTX  2407, 0, 0
+  {
+   COORD (200,740)
+  }
+  WIRE  2408, 0, 0
+  {
+   NET 1742
+   VTX 2405, 2407
+  }
+  VTX  2409, 0, 0
+  {
+   COORD (300,740)
+  }
+  WIRE  2410, 0, 0
+  {
+   NET 1742
+   VTX 2407, 2409
+  }
+  WIRE  2411, 0, 0
+  {
+   NET 1742
+   VTX 2409, 2406
+  }
+ }
+ 
+}
+
+PAGE ""
+{
+ PAGEHEADER
+ {
+  PAGESIZE (3400,2200)
+  MARGINS (200,200,200,200)
+  RECT (0,0,0,0)
+  VARIABLES
+  {
+   #BLOCKTABLE_PAGE="1"
+   #BLOCKTABLE_TEMPL="1"
+   #BLOCKTABLE_VISIBLE="0"
+   #MODIFIED="1222132838"
+   PAGENAME=""
+   PAGENUMBER="1"
+   REVISION="1.0"
+  }
+ }
+ 
+ BODY
+ {
+  TEXT  2902, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 5,1, (0,0,0)
+   TEXT "Created:"
+   RECT (2340,1766,2457,1819)
+   ALIGN 4
+   MARGINS (1,10)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,0,0,"Arial")
+  }
+  TEXT  2903, 0, 0
+  {
+   PAGEALIGN 10
+   TEXT "$CREATIONDATE"
+   RECT (2514,1762,3184,1822)
+   ALIGN 4
+   MARGINS (1,1)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,128,0,"Arial")
+   UPDATE 0
+  }
+  TEXT  2904, 0, 0
+  {
+   PAGEALIGN 10
+   TEXT "Title:"
+   RECT (2338,1826,2409,1879)
+   ALIGN 4
+   MARGINS (1,10)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,0,0,"Arial")
+  }
+  TEXT  2905, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 5,1, (0,0,0)
+   TEXT "$TITLE"
+   RECT (2511,1822,3181,1882)
+   ALIGN 4
+   MARGINS (1,1)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,128,0,"Arial")
+   UPDATE 0
+  }
+  TEXT  2906, 0, 0
+  {
+   PAGEALIGN 10
+   TEXT 
+"(C)ALDEC. Inc\n"+
+"2260 Corporate Circle\n"+
+"Henderson, NV 89074"
+   RECT (2540,1640,2835,1741)
+   MARGINS (1,1)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,0,0,"Arial")
+   MULTILINE
+  }
+  TEXT  2907, 0, 0
+  {
+   PAGEALIGN 10
+   TEXT "Page:"
+   RECT (2338,1944,2417,1997)
+   ALIGN 4
+   MARGINS (1,10)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,0,0,"Arial")
+  }
+  TEXT  2908, 0, 0
+  {
+   PAGEALIGN 10
+   OUTLINE 5,1, (0,0,0)
+   TEXT "$PAGENUMBER / $PAGECOUNT     $PAGENAME"
+   RECT (2510,1940,3180,2000)
+   ALIGN 4
+   MARGINS (1,1)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,128,0,"Arial")
+   UPDATE 0
+  }
+  TEXT  2909, 0, 0
+  {
+   PAGEALIGN 10
+   TEXT "Revision:"
+   RECT (2336,1884,2464,1937)
+   ALIGN 4
+   MARGINS (1,10)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,0,0,"Arial")
+  }
+  TEXT  2910, 0, 0
+  {
+   PAGEALIGN 10
+   TEXT "$Revision"
+   RECT (2510,1894,3170,1929)
+   ALIGN 4
+   MARGINS (1,1)
+   COLOR (0,0,0)
+   FONT (12,0,0,700,0,204,0,"Arial")
+   UPDATE 0
+  }
+  BMPPICT  2911, 0, 0
+  {
+   PAGEALIGN 10
+   RECT (2340,1640,2460,1740)
+   TEXT
+   "KAAAADAAAAAsAAAAAQAYAAAAAADCGAAAEgsAABILAAAAAAAAAAAAAP////////////////////////////////////////////////////////////////////////38+fXt1e3gtufWoN/Hfta2WNKxSdGvP9KwQdS0S9i6Wt7GderapfXu1v79+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////379+3guuHIi97BgeHFjeTLmuXNnuXMnOLIkt/ChNm5bdKtTcujLMWaEMKVAMedFNW3TuXTkvjy4P/////////////////////////////////////////////////////////////////////////////////////////////////////////////+/fHlxufSouzaufPo1ffu4vnz6fv27vv27/v27vr17Pnw5fXr2vDgx+jUrN/Ch9OvU8ieIMKWAcKVAMmhGd/Iefr26P////////////////////////////////////////////////////////////////////////////////////////////////z58u3eufXq2Pz38f78+v/////////////////////////////////////+/vz59fjw5PDgxubOoda0YsieH8KWAMKWAMymJevdrP////////////////////////////////////////////////////////////////////////////////////////z58/fu3/36+f/////////////////////////////////////////////+/fz48v////////n06fXq2PLkzOLJltGrScSZC8KVAMOXAd7GdP79+/////////////////////////////////////////////////////////////////////////////379/z48f///v////////////////////////////////79+vnz6Pjy5f38+P///vfv4fjv4v////7+/fjx4/z69fjw4+vXtNi3a8acGMKVAMOXANi7Wfz68/////////////////////////////////////////////////////////////////////79+/78+f///////////////////////////vv37/jv4f379/379vTo0/fu3vbs2v////37+Pjx5f///v////////////////v28PDhx97AgcmgI8KVAMOXANe5U/389////////////////////////////////////////////////////////////////v/+/v///////////////////vv48P/+/f78+vPo0ffx4/Tp1f////v37/fu3vv38P///////////////////////////////v////789/Pm0uDEjMuhJ8KVAMOXANq/Y//+/f///////////////////////////////////////////////////////////v/////////////////+/vfw4fXr2Pfu3v////fw4fTp1fjw4v////////////////////////////////78+v79/P////z69Pfv4v////78+fPn0d7ChcedG8KVAMOXAOXTkv/////////////////////////////////////////////////////////////////+/vnz6Pv37////vTp1Pnx5vTo1P/+/v////379/////////////////////////////////z59PTo0vXr2P78+f/+/vbt3fz38P////379/Hiytm6csWZDMKWAMeeEPTs0P////////////////////////////////////////////////////////////r06vbt3PXq1f79+/v38PXq2Pz48v////////////////////////////////n06Pv38P////v48vXq1vr16ffu3v////r17PXq2P////////z48+3bvdOvU8OWAcOXANS1Sv/+/f////////////////////////////////////////////7+/f369f////ny5/Xr2PXr2f38+f////////////////////////////v38Pz58/////////r16/To1P////////bv3/Tq1PTq1v////79+/z69f////////////ry5+XMnsqhKMKVAMOYAu3gs/////////////////////////////////////////////79+/bt3P79+//9/Pbu3vv48f////////////////////////////r16/Ln0PPmzvv48f////////Po0vn06v/////+/vnz5/z59P/////////////////////////+/PPm0Nq6b8SYB8OWANS0R//+/f////////////////////////////////79+/v38P////bt3Pz58v////////////////////////79+/fv3/v37/////jw4vbu3vv37/Tq1f////////bs2/nz5/////////////////////////////////////////////z28OnUrs2lMsKVAMSZBPLoxv////////////////////////////////z48vbs2v38+fv27v78+f////////////////////////Xs2/Tq1/Pmzv38+f78+vPmz/Xr1/Tp1P///v////////////////////////////////////////38+vr17P/////////+/fTn1Nm4asOWA8OXAN/Hdf////////////////////////////////z58/jx4/////////////////////////fw4f359P////bu3vz48/ny5vrz6f////77+Pbu3v379/////////////////////////////////79/P79+v////r16/Tp1P359P////////r17OXMnMeeHMKVAM+rMv379v////r37vr37v/////////////////+/fXu3fj06Pj06fj06fj06fj06fLmzvDixu/hxP38+vbu3u7fwO/gxPTq1/j06fj16v////////jz6Pf05/j06Pj06Pj06Pj06Pfz5v37+Pjx4/Pmz/fw4vTs2fPo0/Po0vjz5/v58//+/u7dwM+rQ8KVAMacDfTs0P///9S3b72SJN7Jm////////////+zhxbiKJbaGF7iKHbeIGrWFFLWFFLSCDraFFLSDFNe+gb6TNrSDEbOBCrWFFLWEErWEGM+vavHo0LuNI7aHGbWFErWEErWFErWFFLF+D8+vZ+vcusCVN7aFFLWFE7WDELWEEbOBEL6TM/jz5/bs3dm3aMOVAsOWAOjXnf///+7jx7OBArWFFvv48v79/P///8OcQat1AMSfRa99ALKBCLqMJLuOJrqOJ7mMIrmMJb6UL7KABrJ/BLqOJrqNJ7uOJ7F9Bqx3ANe9fbWFD7F/BryQLLyRLLyQLLqNJLqNKL+WOL6ULax2ALJ/BrqOJ7qOJrqNJbqNJbWGId7Jl/z38+DEicWZDsKWAOHLf////////9a7d7KBAMWfS9i/g9Gya6t1AMWfRODKmat1AMmmUvfu3vr27fr37/n16/r37uzgw7F9B72RKPj06fr38Pr38Ni+gKp0AM2tXrWFD7+VLvbw4vfy5ffy5PLmzvjw4vn27cGYNq14AOLOn/r37/r37/r27vr27vn16/r27fz38+bOocieHcKVANvAZP////////r27byRIrF/AL+VMLF+Bq57Au3fwufVr6lyAMuoVfr06v////////////////Lq1rB9CL2RKv///v///////+PSpat1AM2sXbiJFbKABbuQK7yRMLyQLreIJuLNn////8OcP698AvXu3v////////////////////////779+rWr8uhKcKVANe6V////////////+PRorJ/ALqNHK97A8yrXv///+DJl6lyAMqoVv////////////////////Ho0rB9CL2SKv////z48vnv4t3Eiqt1AM6uX7iJFbSEDr+WM8GYOcGYO76UO+bVrf///8ObPK98AvXv4P////////////////////////78+ezauM2lM8KVANe6Vv////////////7+/MikSa98ALSEE/Ps2f///+HMnqlxAMqoVv////////////////////Hn0LB9CLuPI/Tt2ezcu/Ln0dCwZKt0AM6uYbaGEb2TKO3cvPPr2fTs2vPr1vv58////8OdP613AN/Jl/Xv3/Xv3/Pr1+7fwP369f/////9+u3bvM2mOMKVANi8Wv///////////////+/lzK97C9i/hf///////+LQpqVrAMekTv///////////////////+rZta56AK15ALB9BLB8ArB8A614AK14ANi+gLSDCq54ALF9BLF/CbF+CKx3BeHNnv///9CybahvAK13ALF+B7B+B6x2AcKZPP379v////79+u3aus2lNcKVANzDbP///////////////////9zGk/n27f///////+nbu7uQPNa8ff////78+fr16v///////+ratsKcQ8CWNcCXN8KaPL+WNL6TM9e9gfPr1sSfRMGaPcGaO8GZOsGZOr2TOOfXsv////bx5c6uZsGYOsCWNMCWNL2TOMypWvz48f////77+OvWscuiK8KVAOHLgP////////////////////r37//////////////+/fz58fv27/////79+/To0/37+P////fw4ffv3vTp1Pr27f79+/379v369P////////79+v79+v79+v79+v79+v79+P/+/f369v359P////z48ffw4Pny5vz58fr16v369f////z48ufPosmeHsKVAOnZof////////////////////////////////////////ny5vTp1Pv48f////jw4/jx5P////7+/Pbt3Pbt3P///v////////////////////////////////////////////////z58/To0v////////bs2fTq1/37+P////////////rz6eHFjMWaEcadEfXu1v////////////////////////////////////////nz6fjy5Pfv4P////r06fPo1P////////////////////////////////////////////////////v27/r06v////////////Xr1/z48P////v38Pnz5/////////////////br3Nq6cMOWA8+tN/38+P////////////////////////////////////////37+PTp1fXs2v////79+/38+f////////////////////////////////////379/78+f////////v38PPn0P/+/v////////Xr2Pfv4f////////////////////38+P79+u/gxdKsSsKVAODKff////////////////////////////////////////////////369v38+P////////////////////////////////////////////v48fLmzfPmz/369v////////Pp1fr17f////////v37/37+P////////////////////v27fnz6OfPo8qfIsSZCfTrz/////////////////////////////////////////////////////////////////////////////////////z69PXs2vr27v////jw4/fu3vnz5/Xr2f////////Tq1ffw4f////////////////////////////nz5/38+Pz58vLl0Ny9d8OXBta3T/7+/P/////////////////////////////////////////////////////////////////////+/fz58v////////Xr2Pbt3fTo0v369f379vPmz/jy5fPn0f///v////369v7+/P////////////////////////v38PTp1fn06fz38OnVsc+oPsOVA+/kvf////////////////////////////////////////////////////////////n06fjz6P/////+/vXr1vz48f////nz5/fu3vjw4/ft3P////r17PPo0vv27f////////////////////////////79+vfv4P78+fr27ffu3vrz6Pbs292+fcWZDNi7Wv/////////////////////////////////////////////////////////////+/vXr2PXs2fr16/////v37/Xr2P7+/v/+/vbt3fPm0Pn06f////////////////////////////////////////////fv4PXr2Pfv3v79/Pbs2vny5erUr86nOcefFffy3v////////////////////////////////////////////////////////////////r27ffv4PXp1P/9/P79+/Tp1P379v////////38+f////////////////////////////////379/Xr2Pjx4/////bt3Pjw4vfu3f////79+vLjzNi2Z8OYCOnZov////////////////////////////////////////////////////////////////////////n16vfw4f/+/f////7+/f///v/////////////////////////////+/vr16/z59P////bu3ffv3/Xq1vz69fz69fXq2P369f7+/vbr2uDDisidGd/HeP/////////////////////////////////////////////////////////////////////////////////////////////////////////////////+/fv37v379v////jw4/Xq1/Tq1f379/v37/Xp1fbs2vz69v////////////jv4uXNn8ykL9q/Zv79+//////////////////////////////////////////////////////////////////////////////////////+/v37+P/+/v////z58/z69f////r06fTp0/Xs2fz69Pv27vXt3PXr2Pr17P////v48f369f/////////+/vjw5OfRp9CpQdzCbP79+/////////////////////////////////////////////////////////////////////////////////////////z69vTq1fjw4v379/369vXr2Pz69v78+fjw4fXs2/jz5/////v48Pv37//+/v////////////////38+PXr2ubMn9GsR+PQjP///////////////////////////////////////////////////////////////////////////////////////////////////vv48ffw4vr06v////v48fz58//////+/f379////////////////////////////////vv27vHiyeDEiti5YPHmxP///////////////////////////////////////////////////////////////////////////////////////////////////////////////v////////////////////////////////////////////////////z58vXr1+jTq93BfefVnf379f////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////7+/f769vnz6fPn0ezbuOjUqe7fuvv37f/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////+/v/+/v79+/38+Pz58vv17Pnx5ffv4Pfv3/ny5vv38P///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////wAA"
+  }
+  GROUP  2912, 0, 0
+  {
+   PAGEALIGN 10
+   RECT (2320,1620,3201,2001)
+   FREEID 1
+   LINE  594, 0, 0
+   {
+    OUTLINE 0,1, (128,128,128)
+    POINTS ( (880,380), (880,0), (0,0), (0,380), (880,380) )
+    FILL (1,(0,0,0),0)
+   }
+  }
+  GROUP  2913, 0, 0
+  {
+   PAGEALIGN 10
+   RECT (2320,1820,3201,1821)
+   FREEID 1
+   LINE  578, 0, 0
+   {
+    OUTLINE 0,1, (128,128,128)
+    POINTS ( (0,0), (880,0) )
+    FILL (1,(0,0,0),0)
+   }
+  }
+  GROUP  2914, 0, 0
+  {
+   PAGEALIGN 10
+   RECT (2320,1760,3201,1761)
+   FREEID 1
+   LINE  577, 0, 0
+   {
+    OUTLINE 0,1, (128,128,128)
+    POINTS ( (0,0), (880,0) )
+    FILL (1,(0,0,0),0)
+   }
+  }
+  GROUP  2915, 0, 0
+  {
+   PAGEALIGN 10
+   RECT (2320,1880,3201,1881)
+   FREEID 1
+   LINE  583, 0, 0
+   {
+    OUTLINE 0,1, (128,128,128)
+    POINTS ( (0,0), (880,0) )
+    FILL (1,(0,0,0),0)
+   }
+  }
+  GROUP  2916, 0, 0
+  {
+   PAGEALIGN 10
+   RECT (2320,1940,3201,1941)
+   FREEID 1
+   LINE  582, 0, 0
+   {
+    OUTLINE 0,1, (128,128,128)
+    POINTS ( (0,0), (880,0) )
+    FILL (1,(0,0,0),0)
+   }
+  }
+  GROUP  2917, 0, 0
+  {
+   PAGEALIGN 10
+   RECT (2500,1620,2501,1761)
+   FREEID 1
+   LINE  581, 0, 0
+   {
+    OUTLINE 0,1, (128,128,128)
+    POINTS ( (0,0), (0,140) )
+   }
+  }
+  GROUP  2918, 0, 0
+  {
+   PAGEALIGN 10
+   RECT (2500,1760,2501,2001)
+   FREEID 1
+   LINE  579, 0, 0
+   {
+    OUTLINE 0,1, (128,128,128)
+    POINTS ( (0,0), (0,240) )
+   }
+  }
+ }
+ 
+}
+

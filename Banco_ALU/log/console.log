@@ -1,0 +1,602 @@
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+acom -work Banco_ALU -2002  $DSN/src/alu.vhd $DSN/src/branch_imm_gen.vhd $DSN/src/const_4.vhd "$DSN/src/control mejorado.vhd" $DSN/src/conca.vhd $DSN/src/bancoderegistros.vhd $DSN/src/data_memory.vhd $DSN/src/instruction_memory_2.vhd $DSN/src/mux2to1_1bit.vhd $DSN/src/instruction_memory.vhd $DSN/src/mux2to1_5bit.vhd $DSN/src/pc_register.vhd $DSN/src/signal_extension.vhd $DSN/src/pc_adder.vhd $DSN/src/mux2to1_32bit.vhd $DSN/src/control_decoder.vhd $DSN/src/pruebas.bde $DSN/src/memoria_unificada.vhd $DSN/src/multiciclo.bde $DSN/src/control_multiciclo.vhd $DSN/src/mux4to1_32bit.vhd
+# Compile...
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\alu.vhd
+# Compile Entity "alu_32bit"
+# Compile Architecture "Behavioral" of Entity "alu_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\branch_imm_gen.vhd
+# Compile Entity "branch_imm_gen"
+# Compile Architecture "Behavioral" of Entity "branch_imm_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\const_4.vhd
+# Compile Entity "const_4_gen"
+# Compile Architecture "Behavioral" of Entity "const_4_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control mejorado.vhd
+# Compile Entity "control_decoder_mejorado"
+# Compile Architecture "Behavioral" of Entity "control_decoder_mejorado"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\conca.vhd
+# Compile Entity "conca"
+# Compile Architecture "Behavioral" of Entity "conca"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\bancoderegistros.vhd
+# Compile Entity "BancoDeRegistros"
+# Compile Architecture "Behavioral" of Entity "BancoDeRegistros"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\data_memory.vhd
+# Compile Entity "data_memory"
+# Compile Architecture "Behavioral" of Entity "data_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory_2.vhd
+# Compile Entity "instruction_memory_2"
+# Compile Architecture "Behavioral" of Entity "instruction_memory_2"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_1bit.vhd
+# Compile Entity "mux2to1_1bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_1bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory.vhd
+# Compile Entity "instruction_memory"
+# Compile Architecture "rtl" of Entity "instruction_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_5bit.vhd
+# Compile Entity "mux2to1_5bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_5bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_register.vhd
+# Compile Entity "pc_register"
+# Compile Architecture "Behavioral" of Entity "pc_register"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\signal_extension.vhd
+# Compile Entity "sign_extension"
+# Compile Architecture "Behavioral" of Entity "sign_extension"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_adder.vhd
+# Compile Entity "pc_adder"
+# Compile Architecture "Behavioral" of Entity "pc_adder"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_32bit.vhd
+# Compile Entity "mux2to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_decoder.vhd
+# Compile Entity "control_decoder"
+# Compile Architecture "Behavioral" of Entity "control_decoder"
+# File: .\pruebas.vhd
+# Compile Entity "PRUEBAS"
+# Compile Architecture "PRUEBAS" of Entity "PRUEBAS"
+# Warning: ELAB1_0026: PRUEBAS.bde(pruebas.vhd) : (78, 0): There is no default binding for component "alu_32bit".(Port "Zero" is not on the entity).
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\memoria_unificada.vhd
+# Compile Entity "memoria_unificada"
+# Compile Architecture "Behavioral" of Entity "memoria_unificada"
+# File: .\multiciclo.vhd
+# Compile Entity "MultiCiclo"
+# Compile Architecture "MultiCiclo" of Entity "MultiCiclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_multiciclo.vhd
+# Compile Entity "control_multiciclo"
+# Compile Architecture "Behavioral" of Entity "control_multiciclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux4to1_32bit.vhd
+# Compile Entity "mux4to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux4to1_32bit"
+# Compile success 0 Errors 1 Warnings  Analysis time :  3.0 [s]
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+acom -work Banco_ALU -2002  $DSN/src/alu.vhd $DSN/src/branch_imm_gen.vhd $DSN/src/const_4.vhd "$DSN/src/control mejorado.vhd" $DSN/src/conca.vhd $DSN/src/bancoderegistros.vhd $DSN/src/data_memory.vhd $DSN/src/instruction_memory_2.vhd $DSN/src/mux2to1_1bit.vhd $DSN/src/instruction_memory.vhd $DSN/src/mux2to1_5bit.vhd $DSN/src/pc_register.vhd $DSN/src/signal_extension.vhd $DSN/src/pc_adder.vhd $DSN/src/mux2to1_32bit.vhd $DSN/src/control_decoder.vhd $DSN/src/pruebas.bde $DSN/src/memoria_unificada.vhd $DSN/src/multiciclo.bde $DSN/src/control_multiciclo.vhd $DSN/src/mux4to1_32bit.vhd
+# Compile...
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\alu.vhd
+# Compile Entity "alu_32bit"
+# Compile Architecture "Behavioral" of Entity "alu_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\branch_imm_gen.vhd
+# Compile Entity "branch_imm_gen"
+# Compile Architecture "Behavioral" of Entity "branch_imm_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\const_4.vhd
+# Compile Entity "const_4_gen"
+# Compile Architecture "Behavioral" of Entity "const_4_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control mejorado.vhd
+# Compile Entity "control_decoder_mejorado"
+# Compile Architecture "Behavioral" of Entity "control_decoder_mejorado"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\conca.vhd
+# Compile Entity "conca"
+# Compile Architecture "Behavioral" of Entity "conca"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\bancoderegistros.vhd
+# Compile Entity "BancoDeRegistros"
+# Compile Architecture "Behavioral" of Entity "BancoDeRegistros"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\data_memory.vhd
+# Compile Entity "data_memory"
+# Compile Architecture "Behavioral" of Entity "data_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory_2.vhd
+# Compile Entity "instruction_memory_2"
+# Compile Architecture "Behavioral" of Entity "instruction_memory_2"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_1bit.vhd
+# Compile Entity "mux2to1_1bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_1bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory.vhd
+# Compile Entity "instruction_memory"
+# Compile Architecture "rtl" of Entity "instruction_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_5bit.vhd
+# Compile Entity "mux2to1_5bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_5bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_register.vhd
+# Compile Entity "pc_register"
+# Compile Architecture "Behavioral" of Entity "pc_register"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\signal_extension.vhd
+# Compile Entity "sign_extension"
+# Compile Architecture "Behavioral" of Entity "sign_extension"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_adder.vhd
+# Compile Entity "pc_adder"
+# Compile Architecture "Behavioral" of Entity "pc_adder"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_32bit.vhd
+# Compile Entity "mux2to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_decoder.vhd
+# Compile Entity "control_decoder"
+# Compile Architecture "Behavioral" of Entity "control_decoder"
+# File: .\pruebas.vhd
+# Compile Entity "PRUEBAS"
+# Compile Architecture "PRUEBAS" of Entity "PRUEBAS"
+# Warning: ELAB1_0026: PRUEBAS.bde(pruebas.vhd) : (78, 0): There is no default binding for component "alu_32bit".(Port "Zero" is not on the entity).
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\memoria_unificada.vhd
+# Compile Entity "memoria_unificada"
+# Compile Architecture "Behavioral" of Entity "memoria_unificada"
+# File: .\multiciclo.vhd
+# Compile Entity "MultiCiclo"
+# Compile Architecture "MultiCiclo" of Entity "MultiCiclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_multiciclo.vhd
+# Compile Entity "control_multiciclo"
+# Compile Architecture "Behavioral" of Entity "control_multiciclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux4to1_32bit.vhd
+# Compile Entity "mux4to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux4to1_32bit"
+# Compile success 0 Errors 1 Warnings  Analysis time :  1.0 [s]
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+asim -advdataflow  multiciclo multiciclo
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+# asim: Stack memory: 32MB
+# asim: Retval memory: 32MB
+# KERNEL: Main thread initiated.
+# KERNEL: Kernel process initialization phase.
+# KERNEL: Time resolution set to 1ps.
+# ELAB2: Elaboration final pass...
+# ELAB2: Create instances ...
+# ELAB2: Create instances complete.
+# ELAB2: Elaboration final pass complete - time: 0.0 [s].
+# KERNEL: Kernel process initialization done.
+# Allocation: Simulator allocated 1974 kB (elbread=1024 elab2=662 kernel=287 sdf=0)
+#  08:45 a. m., viernes, 11 de diciembre de 2026
+#  Simulation has been initialized
+#  Selected Top-Level: multiciclo (multiciclo)
+run 2.5us
+# KERNEL: stopped at time: 2500 ns
+# KERNEL: Simulation has finished. There are no more test vectors to simulate.
+run 2.5us
+# KERNEL: stopped at time: 5 us
+# KERNEL: Simulation has finished. There are no more test vectors to simulate.
+run 2.5us
+# KERNEL: stopped at time: 7500 ns
+# KERNEL: Simulation has finished. There are no more test vectors to simulate.
+run 2.5us
+# KERNEL: stopped at time: 10 us
+run 2.5us
+# KERNEL: stopped at time: 12500 ns
+run 2.5us
+# KERNEL: stopped at time: 15 us
+run 2.5us
+# KERNEL: stopped at time: 17500 ns
+endsim
+#  Simulation has been stopped
+asim -advdataflow  multiciclo multiciclo
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+# asim: Stack memory: 32MB
+# asim: Retval memory: 32MB
+# KERNEL: Main thread initiated.
+# KERNEL: Kernel process initialization phase.
+# KERNEL: Time resolution set to 1ps.
+# ELAB2: Elaboration final pass...
+# ELAB2: Create instances ...
+# ELAB2: Create instances complete.
+# ELAB2: Elaboration final pass complete - time: 0.0 [s].
+# KERNEL: Kernel process initialization done.
+# Allocation: Simulator allocated 1974 kB (elbread=1024 elab2=662 kernel=287 sdf=0)
+#  08:48 a. m., viernes, 11 de diciembre de 2026
+#  Simulation has been initialized
+#  Selected Top-Level: multiciclo (multiciclo)
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+# Cannot set breakpoint
+endsim
+#  Simulation has been stopped
+acom -work Banco_ALU -2002  $DSN/src/alu.vhd $DSN/src/branch_imm_gen.vhd $DSN/src/const_4.vhd "$DSN/src/control mejorado.vhd" $DSN/src/conca.vhd $DSN/src/bancoderegistros.vhd $DSN/src/data_memory.vhd $DSN/src/instruction_memory_2.vhd $DSN/src/mux2to1_1bit.vhd $DSN/src/instruction_memory.vhd $DSN/src/mux2to1_5bit.vhd $DSN/src/pc_register.vhd $DSN/src/signal_extension.vhd $DSN/src/pc_adder.vhd $DSN/src/mux2to1_32bit.vhd $DSN/src/control_decoder.vhd $DSN/src/pruebas.bde $DSN/src/memoria_unificada.vhd $DSN/src/multiciclo.bde $DSN/src/control_multiciclo.vhd $DSN/src/mux4to1_32bit.vhd
+# Compile...
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\alu.vhd
+# Compile Entity "alu_32bit"
+# Compile Architecture "Behavioral" of Entity "alu_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\branch_imm_gen.vhd
+# Compile Entity "branch_imm_gen"
+# Compile Architecture "Behavioral" of Entity "branch_imm_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\const_4.vhd
+# Compile Entity "const_4_gen"
+# Compile Architecture "Behavioral" of Entity "const_4_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control mejorado.vhd
+# Compile Entity "control_decoder_mejorado"
+# Compile Architecture "Behavioral" of Entity "control_decoder_mejorado"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\conca.vhd
+# Compile Entity "conca"
+# Compile Architecture "Behavioral" of Entity "conca"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\bancoderegistros.vhd
+# Compile Entity "BancoDeRegistros"
+# Compile Architecture "Behavioral" of Entity "BancoDeRegistros"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\data_memory.vhd
+# Compile Entity "data_memory"
+# Compile Architecture "Behavioral" of Entity "data_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory_2.vhd
+# Compile Entity "instruction_memory_2"
+# Compile Architecture "Behavioral" of Entity "instruction_memory_2"
+# Error: COMP96_0128: instruction_memory_2.vhd : (49, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (50, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (51, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (52, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (53, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (54, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (55, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (56, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (57, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (58, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (59, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (60, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (61, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (62, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (63, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (64, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (65, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (66, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (67, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (68, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (69, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (70, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (71, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (72, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (73, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (74, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (75, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (76, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (77, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (78, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (79, 9): Value out of range required in this context.
+# Error: COMP96_0128: instruction_memory_2.vhd : (80, 9): Value out of range required in this context.
+# Error: COMP96_0129: instruction_memory_2.vhd : (16, 32): Value 32 is out of range required in this context.
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_1bit.vhd
+# Compile Entity "mux2to1_1bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_1bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory.vhd
+# Compile Entity "instruction_memory"
+# Compile Architecture "rtl" of Entity "instruction_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_5bit.vhd
+# Compile Entity "mux2to1_5bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_5bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_register.vhd
+# Compile Entity "pc_register"
+# Compile Architecture "Behavioral" of Entity "pc_register"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\signal_extension.vhd
+# Compile Entity "sign_extension"
+# Compile Architecture "Behavioral" of Entity "sign_extension"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_adder.vhd
+# Compile Entity "pc_adder"
+# Compile Architecture "Behavioral" of Entity "pc_adder"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_32bit.vhd
+# Compile Entity "mux2to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_decoder.vhd
+# Compile Entity "control_decoder"
+# Compile Architecture "Behavioral" of Entity "control_decoder"
+# File: .\pruebas.vhd
+# Compile Entity "PRUEBAS"
+# Compile Architecture "PRUEBAS" of Entity "PRUEBAS"
+# Warning: ELAB1_0026: PRUEBAS.bde(pruebas.vhd) : (78, 0): There is no default binding for component "alu_32bit".(Port "Zero" is not on the entity).
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\memoria_unificada.vhd
+# Compile Entity "memoria_unificada"
+# Compile Architecture "Behavioral" of Entity "memoria_unificada"
+# File: .\multiciclo.vhd
+# Compile Entity "MultiCiclo"
+# Compile Architecture "MultiCiclo" of Entity "MultiCiclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_multiciclo.vhd
+# Compile Entity "control_multiciclo"
+# Compile Architecture "Behavioral" of Entity "control_multiciclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux4to1_32bit.vhd
+# Compile Entity "mux4to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux4to1_32bit"
+# Compile failure 33 Errors 1 Warnings  Analysis time :  4.0 [s]
+acom -work Banco_ALU -2002  $DSN/src/alu.vhd $DSN/src/branch_imm_gen.vhd $DSN/src/const_4.vhd "$DSN/src/control mejorado.vhd" $DSN/src/conca.vhd $DSN/src/bancoderegistros.vhd $DSN/src/data_memory.vhd $DSN/src/instruction_memory_2.vhd $DSN/src/mux2to1_1bit.vhd $DSN/src/instruction_memory.vhd $DSN/src/mux2to1_5bit.vhd $DSN/src/pc_register.vhd $DSN/src/signal_extension.vhd $DSN/src/pc_adder.vhd $DSN/src/mux2to1_32bit.vhd $DSN/src/control_decoder.vhd $DSN/src/pruebas.bde $DSN/src/memoria_unificada.vhd $DSN/src/multiciclo.bde $DSN/src/control_multiciclo.vhd $DSN/src/mux4to1_32bit.vhd
+# Compile...
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\alu.vhd
+# Compile Entity "alu_32bit"
+# Compile Architecture "Behavioral" of Entity "alu_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\branch_imm_gen.vhd
+# Compile Entity "branch_imm_gen"
+# Compile Architecture "Behavioral" of Entity "branch_imm_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\const_4.vhd
+# Compile Entity "const_4_gen"
+# Compile Architecture "Behavioral" of Entity "const_4_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control mejorado.vhd
+# Compile Entity "control_decoder_mejorado"
+# Compile Architecture "Behavioral" of Entity "control_decoder_mejorado"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\conca.vhd
+# Compile Entity "conca"
+# Compile Architecture "Behavioral" of Entity "conca"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\bancoderegistros.vhd
+# Compile Entity "BancoDeRegistros"
+# Compile Architecture "Behavioral" of Entity "BancoDeRegistros"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\data_memory.vhd
+# Compile Entity "data_memory"
+# Compile Architecture "Behavioral" of Entity "data_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory_2.vhd
+# Compile Entity "instruction_memory_2"
+# Compile Architecture "Behavioral" of Entity "instruction_memory_2"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_1bit.vhd
+# Compile Entity "mux2to1_1bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_1bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory.vhd
+# Compile Entity "instruction_memory"
+# Compile Architecture "rtl" of Entity "instruction_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_5bit.vhd
+# Compile Entity "mux2to1_5bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_5bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_register.vhd
+# Compile Entity "pc_register"
+# Compile Architecture "Behavioral" of Entity "pc_register"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\signal_extension.vhd
+# Compile Entity "sign_extension"
+# Compile Architecture "Behavioral" of Entity "sign_extension"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_adder.vhd
+# Compile Entity "pc_adder"
+# Compile Architecture "Behavioral" of Entity "pc_adder"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_32bit.vhd
+# Compile Entity "mux2to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_decoder.vhd
+# Compile Entity "control_decoder"
+# Compile Architecture "Behavioral" of Entity "control_decoder"
+# File: .\pruebas.vhd
+# Compile Entity "PRUEBAS"
+# Compile Architecture "PRUEBAS" of Entity "PRUEBAS"
+# Warning: ELAB1_0026: PRUEBAS.bde(pruebas.vhd) : (78, 0): There is no default binding for component "alu_32bit".(Port "Zero" is not on the entity).
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\memoria_unificada.vhd
+# Compile Entity "memoria_unificada"
+# Compile Architecture "Behavioral" of Entity "memoria_unificada"
+# File: .\multiciclo.vhd
+# Compile Entity "MultiCiclo"
+# Compile Architecture "MultiCiclo" of Entity "MultiCiclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_multiciclo.vhd
+# Compile Entity "control_multiciclo"
+# Compile Architecture "Behavioral" of Entity "control_multiciclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux4to1_32bit.vhd
+# Compile Entity "mux4to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux4to1_32bit"
+# Compile success 0 Errors 1 Warnings  Analysis time :  2.0 [s]
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+asim -advdataflow  multiciclo multiciclo
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+# asim: Stack memory: 32MB
+# asim: Retval memory: 32MB
+# KERNEL: Main thread initiated.
+# KERNEL: Kernel process initialization phase.
+# KERNEL: Time resolution set to 1ps.
+# ELAB2: Elaboration final pass...
+# ELAB2: Create instances ...
+# ELAB2: Create instances complete.
+# ELAB2: Elaboration final pass complete - time: 0.0 [s].
+# KERNEL: Kernel process initialization done.
+# Allocation: Simulator allocated 1974 kB (elbread=1024 elab2=662 kernel=287 sdf=0)
+#  09:32 a. m., viernes, 11 de diciembre de 2026
+#  Simulation has been initialized
+#  Selected Top-Level: multiciclo (multiciclo)
+run 2.5us
+# KERNEL: stopped at time: 2500 ns
+endsim
+#  Simulation has been stopped
+acom -work Banco_ALU -2002  $DSN/src/alu.vhd $DSN/src/branch_imm_gen.vhd $DSN/src/const_4.vhd "$DSN/src/control mejorado.vhd" $DSN/src/conca.vhd $DSN/src/bancoderegistros.vhd $DSN/src/data_memory.vhd $DSN/src/instruction_memory_2.vhd $DSN/src/mux2to1_1bit.vhd $DSN/src/instruction_memory.vhd $DSN/src/mux2to1_5bit.vhd $DSN/src/pc_register.vhd $DSN/src/signal_extension.vhd $DSN/src/pc_adder.vhd $DSN/src/mux2to1_32bit.vhd $DSN/src/control_decoder.vhd $DSN/src/pruebas.bde $DSN/src/memoria_unificada.vhd $DSN/src/multiciclo.bde $DSN/src/control_multiciclo.vhd $DSN/src/mux4to1_32bit.vhd
+# Compile...
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\alu.vhd
+# Compile Entity "alu_32bit"
+# Compile Architecture "Behavioral" of Entity "alu_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\branch_imm_gen.vhd
+# Compile Entity "branch_imm_gen"
+# Compile Architecture "Behavioral" of Entity "branch_imm_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\const_4.vhd
+# Compile Entity "const_4_gen"
+# Compile Architecture "Behavioral" of Entity "const_4_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control mejorado.vhd
+# Compile Entity "control_decoder_mejorado"
+# Compile Architecture "Behavioral" of Entity "control_decoder_mejorado"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\conca.vhd
+# Compile Entity "conca"
+# Compile Architecture "Behavioral" of Entity "conca"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\bancoderegistros.vhd
+# Compile Entity "BancoDeRegistros"
+# Compile Architecture "Behavioral" of Entity "BancoDeRegistros"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\data_memory.vhd
+# Compile Entity "data_memory"
+# Compile Architecture "Behavioral" of Entity "data_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory_2.vhd
+# Compile Entity "instruction_memory_2"
+# Compile Architecture "Behavioral" of Entity "instruction_memory_2"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_1bit.vhd
+# Compile Entity "mux2to1_1bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_1bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory.vhd
+# Compile Entity "instruction_memory"
+# Compile Architecture "rtl" of Entity "instruction_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_5bit.vhd
+# Compile Entity "mux2to1_5bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_5bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_register.vhd
+# Compile Entity "pc_register"
+# Compile Architecture "Behavioral" of Entity "pc_register"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\signal_extension.vhd
+# Compile Entity "sign_extension"
+# Compile Architecture "Behavioral" of Entity "sign_extension"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_adder.vhd
+# Compile Entity "pc_adder"
+# Compile Architecture "Behavioral" of Entity "pc_adder"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_32bit.vhd
+# Compile Entity "mux2to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_decoder.vhd
+# Compile Entity "control_decoder"
+# Compile Architecture "Behavioral" of Entity "control_decoder"
+# File: .\pruebas.vhd
+# Compile Entity "PRUEBAS"
+# Compile Architecture "PRUEBAS" of Entity "PRUEBAS"
+# Warning: ELAB1_0026: PRUEBAS.bde(pruebas.vhd) : (78, 0): There is no default binding for component "alu_32bit".(Port "Zero" is not on the entity).
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\memoria_unificada.vhd
+# Compile Entity "memoria_unificada"
+# Compile Architecture "Behavioral" of Entity "memoria_unificada"
+# File: .\multiciclo.vhd
+# Compile Entity "MultiCiclo"
+# Compile Architecture "MultiCiclo" of Entity "MultiCiclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_multiciclo.vhd
+# Compile Entity "control_multiciclo"
+# Compile Architecture "Behavioral" of Entity "control_multiciclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux4to1_32bit.vhd
+# Compile Entity "mux4to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux4to1_32bit"
+# Compile success 0 Errors 1 Warnings  Analysis time :  3.0 [s]
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+asim -advdataflow  multiciclo multiciclo
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+# asim: Stack memory: 32MB
+# asim: Retval memory: 32MB
+# KERNEL: Main thread initiated.
+# KERNEL: Kernel process initialization phase.
+# KERNEL: Time resolution set to 1ps.
+# ELAB2: Elaboration final pass...
+# ELAB2: Create instances ...
+# ELAB2: Create instances complete.
+# ELAB2: Elaboration final pass complete - time: 0.0 [s].
+# KERNEL: Kernel process initialization done.
+# Allocation: Simulator allocated 1974 kB (elbread=1024 elab2=662 kernel=287 sdf=0)
+#  09:33 a. m., viernes, 11 de diciembre de 2026
+#  Simulation has been initialized
+#  Selected Top-Level: multiciclo (multiciclo)
+run 2.5us
+# KERNEL: stopped at time: 2500 ns
+run 2.5us
+# KERNEL: stopped at time: 5 us
+acom -work Banco_ALU -2002  $DSN/src/alu.vhd $DSN/src/branch_imm_gen.vhd $DSN/src/const_4.vhd "$DSN/src/control mejorado.vhd" $DSN/src/conca.vhd $DSN/src/bancoderegistros.vhd $DSN/src/data_memory.vhd $DSN/src/instruction_memory_2.vhd $DSN/src/mux2to1_1bit.vhd $DSN/src/instruction_memory.vhd $DSN/src/mux2to1_5bit.vhd $DSN/src/pc_register.vhd $DSN/src/signal_extension.vhd $DSN/src/pc_adder.vhd $DSN/src/mux2to1_32bit.vhd $DSN/src/control_decoder.vhd $DSN/src/pruebas.bde $DSN/src/memoria_unificada.vhd $DSN/src/multiciclo.bde $DSN/src/control_multiciclo.vhd $DSN/src/mux4to1_32bit.vhd
+# Compile...
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\alu.vhd
+# Compile Entity "alu_32bit"
+# Compile Architecture "Behavioral" of Entity "alu_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\branch_imm_gen.vhd
+# Compile Entity "branch_imm_gen"
+# Compile Architecture "Behavioral" of Entity "branch_imm_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\const_4.vhd
+# Compile Entity "const_4_gen"
+# Compile Architecture "Behavioral" of Entity "const_4_gen"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control mejorado.vhd
+# Compile Entity "control_decoder_mejorado"
+# Compile Architecture "Behavioral" of Entity "control_decoder_mejorado"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\conca.vhd
+# Compile Entity "conca"
+# Compile Architecture "Behavioral" of Entity "conca"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\bancoderegistros.vhd
+# Compile Entity "BancoDeRegistros"
+# Compile Architecture "Behavioral" of Entity "BancoDeRegistros"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\data_memory.vhd
+# Compile Entity "data_memory"
+# Compile Architecture "Behavioral" of Entity "data_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory_2.vhd
+# Compile Entity "instruction_memory_2"
+# Compile Architecture "Behavioral" of Entity "instruction_memory_2"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_1bit.vhd
+# Compile Entity "mux2to1_1bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_1bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory.vhd
+# Compile Entity "instruction_memory"
+# Compile Architecture "rtl" of Entity "instruction_memory"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_5bit.vhd
+# Compile Entity "mux2to1_5bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_5bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_register.vhd
+# Compile Entity "pc_register"
+# Compile Architecture "Behavioral" of Entity "pc_register"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\signal_extension.vhd
+# Compile Entity "sign_extension"
+# Compile Architecture "Behavioral" of Entity "sign_extension"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_adder.vhd
+# Compile Entity "pc_adder"
+# Compile Architecture "Behavioral" of Entity "pc_adder"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_32bit.vhd
+# Compile Entity "mux2to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux2to1_32bit"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_decoder.vhd
+# Compile Entity "control_decoder"
+# Compile Architecture "Behavioral" of Entity "control_decoder"
+# File: .\pruebas.vhd
+# Compile Entity "PRUEBAS"
+# Compile Architecture "PRUEBAS" of Entity "PRUEBAS"
+# Warning: ELAB1_0026: PRUEBAS.bde(pruebas.vhd) : (78, 0): There is no default binding for component "alu_32bit".(Port "Zero" is not on the entity).
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\memoria_unificada.vhd
+# Compile Entity "memoria_unificada"
+# Compile Architecture "Behavioral" of Entity "memoria_unificada"
+# File: .\multiciclo.vhd
+# Compile Entity "MultiCiclo"
+# Compile Architecture "MultiCiclo" of Entity "MultiCiclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_multiciclo.vhd
+# Compile Entity "control_multiciclo"
+# Compile Architecture "Behavioral" of Entity "control_multiciclo"
+# File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux4to1_32bit.vhd
+# Compile Entity "mux4to1_32bit"
+# Compile Architecture "Behavioral" of Entity "mux4to1_32bit"
+# Compile success 0 Errors 1 Warnings  Analysis time :  2.0 [s]
+endsim
+#  Simulation has been stopped
+asim -advdataflow  multiciclo multiciclo
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+# asim: Stack memory: 32MB
+# asim: Retval memory: 32MB
+# KERNEL: Main thread initiated.
+# KERNEL: Kernel process initialization phase.
+# KERNEL: Time resolution set to 1ps.
+# ELAB2: Elaboration final pass...
+# ELAB2: Create instances ...
+# ELAB2: Create instances complete.
+# ELAB2: Elaboration final pass complete - time: 0.0 [s].
+# KERNEL: Kernel process initialization done.
+# Allocation: Simulator allocated 1974 kB (elbread=1024 elab2=662 kernel=287 sdf=0)
+#  09:38 a. m., viernes, 11 de diciembre de 2026
+#  Simulation has been initialized
+#  Selected Top-Level: multiciclo (multiciclo)
+run 2.5us
+# KERNEL: stopped at time: 2500 ns
+endsim
+#  Simulation has been stopped
+asim -advdataflow  multiciclo multiciclo
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+# asim: Stack memory: 32MB
+# asim: Retval memory: 32MB
+# KERNEL: Main thread initiated.
+# KERNEL: Kernel process initialization phase.
+# KERNEL: Time resolution set to 1ps.
+# ELAB2: Elaboration final pass...
+# ELAB2: Create instances ...
+# ELAB2: Create instances complete.
+# ELAB2: Elaboration final pass complete - time: 0.0 [s].
+# KERNEL: Kernel process initialization done.
+# Allocation: Simulator allocated 1974 kB (elbread=1024 elab2=662 kernel=287 sdf=0)
+#  09:52 a. m., viernes, 11 de diciembre de 2026
+#  Simulation has been initialized
+#  Selected Top-Level: multiciclo (multiciclo)
+run 2.5us
+# KERNEL: stopped at time: 2500 ns
+#  Simulation has been stopped

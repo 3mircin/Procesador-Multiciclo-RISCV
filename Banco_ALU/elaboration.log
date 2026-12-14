@@ -1,0 +1,31 @@
+elbread.dll ver. 1.0.5.375 Fri Dec 11 09:52:23 2026
+
+
+----------------------------------------------
+Entity              | Architecture | Library
+----------------------------------------------
+multiciclo          | multiciclo   | banco_alu
+pc_register         | behavioral   | banco_alu
+conca               | behavioral   | banco_alu
+sign_extension      | behavioral   | banco_alu
+branch_imm_gen      | behavioral   | banco_alu
+const_4_gen         | behavioral   | banco_alu
+mux2to1_32bit       | behavioral   | banco_alu
+alu_32bit           | behavioral   | banco_alu
+reg_32bit_en        | behavioral   | banco_alu
+mux4to1_32bit       | behavioral   | banco_alu
+control_multiciclo  | behavioral   | banco_alu
+memoria_unificada   | behavioral   | banco_alu
+mux2to1_1bit        | behavioral   | banco_alu
+bancoderegistros    | behavioral   | banco_alu
+mux2to1_5bit        | behavioral   | banco_alu
+----------------------------------------------
+
+-------------------------
+Package         | Library
+-------------------------
+standard        | std
+textio          | std
+std_logic_1164  | ieee
+numeric_std     | ieee
+-------------------------

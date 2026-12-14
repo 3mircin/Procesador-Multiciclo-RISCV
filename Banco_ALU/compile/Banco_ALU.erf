@@ -1,0 +1,115 @@
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\alu.vhd" 
+MESSAGE "Compile Entity "alu_32bit"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "alu_32bit"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\branch_imm_gen.vhd" 
+MESSAGE "Compile Entity "branch_imm_gen"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "branch_imm_gen"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\const_4.vhd" 
+MESSAGE "Compile Entity "const_4_gen"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "const_4_gen"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control mejorado.vhd" 
+MESSAGE "Compile Entity "control_decoder_mejorado"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "control_decoder_mejorado"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\conca.vhd" 
+MESSAGE "Compile Entity "conca"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "conca"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\bancoderegistros.vhd" 
+MESSAGE "Compile Entity "BancoDeRegistros"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "BancoDeRegistros"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\data_memory.vhd" 
+MESSAGE "Compile Entity "data_memory"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "data_memory"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory_2.vhd" 
+MESSAGE "Compile Entity "instruction_memory_2"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "instruction_memory_2"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_1bit.vhd" 
+MESSAGE "Compile Entity "mux2to1_1bit"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "mux2to1_1bit"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\instruction_memory.vhd" 
+MESSAGE "Compile Entity "instruction_memory"" 
+MESSAGE "Compile Architecture "rtl" of Entity "instruction_memory"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_5bit.vhd" 
+MESSAGE "Compile Entity "mux2to1_5bit"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "mux2to1_5bit"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_register.vhd" 
+MESSAGE "Compile Entity "pc_register"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "pc_register"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\signal_extension.vhd" 
+MESSAGE "Compile Entity "sign_extension"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "sign_extension"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\pc_adder.vhd" 
+MESSAGE "Compile Entity "pc_adder"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "pc_adder"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux2to1_32bit.vhd" 
+MESSAGE "Compile Entity "mux2to1_32bit"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "mux2to1_32bit"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_decoder.vhd" 
+MESSAGE "Compile Entity "control_decoder"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "control_decoder"" 
+MESSAGE "File: .\pruebas.vhd" 
+MESSAGE "Compile Entity "PRUEBAS"" 
+MESSAGE "Compile Architecture "PRUEBAS" of Entity "PRUEBAS"" 
+WARNING ELAB1_0026: "There is no default binding for component "alu_32bit".(Port "Zero" is not on the entity)." "c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\compile\pruebas.vhd" 78 0
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\memoria_unificada.vhd" 
+MESSAGE "Compile Entity "memoria_unificada"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "memoria_unificada"" 
+MESSAGE "File: .\multiciclo.vhd" 
+BEGINPROGRESS c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\compile\multiciclo.vhd
+MESSAGE "Compile Entity "MultiCiclo"" 
+UPDATEPROGRESS 2
+MESSAGE "Compile Architecture "MultiCiclo" of Entity "MultiCiclo"" 
+UPDATEPROGRESS 5
+UPDATEPROGRESS 7
+UPDATEPROGRESS 9
+UPDATEPROGRESS 11
+UPDATEPROGRESS 12
+UPDATEPROGRESS 17
+UPDATEPROGRESS 19
+UPDATEPROGRESS 21
+UPDATEPROGRESS 22
+UPDATEPROGRESS 24
+UPDATEPROGRESS 27
+UPDATEPROGRESS 29
+UPDATEPROGRESS 31
+UPDATEPROGRESS 32
+UPDATEPROGRESS 33
+UPDATEPROGRESS 34
+UPDATEPROGRESS 35
+UPDATEPROGRESS 36
+UPDATEPROGRESS 37
+UPDATEPROGRESS 38
+UPDATEPROGRESS 39
+UPDATEPROGRESS 40
+UPDATEPROGRESS 41
+UPDATEPROGRESS 42
+UPDATEPROGRESS 45
+UPDATEPROGRESS 48
+UPDATEPROGRESS 49
+UPDATEPROGRESS 53
+UPDATEPROGRESS 54
+UPDATEPROGRESS 56
+UPDATEPROGRESS 58
+UPDATEPROGRESS 60
+UPDATEPROGRESS 63
+UPDATEPROGRESS 71
+UPDATEPROGRESS 72
+UPDATEPROGRESS 74
+UPDATEPROGRESS 77
+UPDATEPROGRESS 79
+UPDATEPROGRESS 81
+UPDATEPROGRESS 82
+UPDATEPROGRESS 83
+UPDATEPROGRESS 85
+UPDATEPROGRESS 90
+UPDATEPROGRESS 94
+UPDATEPROGRESS 96
+UPDATEPROGRESS 99
+UPDATEPROGRESS 100
+ENDPROGRESS c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\compile\multiciclo.vhd
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\control_multiciclo.vhd" 
+MESSAGE "Compile Entity "control_multiciclo"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "control_multiciclo"" 
+MESSAGE "File: c:\Users\KATANA 15 HX B14W\Downloads\Banco_ALU\Banco_ALU\src\mux4to1_32bit.vhd" 
+MESSAGE "Compile Entity "mux4to1_32bit"" 
+MESSAGE "Compile Architecture "Behavioral" of Entity "mux4to1_32bit"" 
+SUCCESS "Compile success 0 Errors 1 Warnings  Analysis time :  2.0 [s]" 
